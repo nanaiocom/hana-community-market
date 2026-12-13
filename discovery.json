@@ -821,11 +821,6 @@
       "repository": "xxisme/hana-weread",
       "repository_url": "https://github.com/xxisme/hana-weread",
       "source": "discovered",
-      "source_indicators": [
-        "README.md",
-        "manifest.json",
-        "package.json"
-      ],
       "status": "blocked"
     },
     {
