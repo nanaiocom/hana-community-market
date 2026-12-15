@@ -217,6 +217,7 @@
     "imShangLi/full-access-guardian",
     "imShangLi/full-access-guardian-zcode",
     "inao787/hanakocfg",
+    "indigoxred/Hanako-Extension",
     "INKT-love/HanakoAI",
     "inscripoem/magpie-lite",
     "IridescentM/openhanako",
@@ -236,6 +237,7 @@
     "josephtjoa4878/Hanakohanazawa",
     "joyven/taotu",
     "JularDepick/Maix-Agent",
+    "junichi-honda/hanako-bot",
     "jzboy/haoge-ai",
     "kabutinhodubs/Hanako",
     "Kalamari2002/Hanako",
@@ -416,6 +418,7 @@
     "TheEarlyWinter/hana-computer-use-linux-guide",
     "TheEarlyWinter/hana-mobile-client",
     "TheEarlyWinter/hana-paper-reader",
+    "TheEarlyWinter/hanako-codex-bridge",
     "TheEarlyWinter/origin-mcp-transfer-kit",
     "TheEarlyWinter/summary",
     "TheEarlyWinter/TheEarlyWinter",
@@ -2945,6 +2948,17 @@
       "status": "blocked"
     },
     {
+      "error": "Legacy manifest v1; v2 market compatibility not established",
+      "manifest_id": null,
+      "manifest_name": "Hanako Manga Translator",
+      "manifest_release_version": "0.1.0",
+      "manifest_version": 1,
+      "release_url": "https://github.com/indigoxred/Hanako-Extension/releases/download/sha-24bd679/hanako-extension-chrome.zip",
+      "repository": "indigoxred/Hanako-Extension",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
       "error": "No stable Release; source inspection only",
       "repository": "INKT-love/HanakoAI",
       "repository_url": "https://github.com/INKT-love/HanakoAI",
@@ -3189,6 +3203,16 @@
       "status": "blocked"
     },
     {
+      "error": "No stable Release; source inspection only",
+      "repository": "junichi-honda/hanako-bot",
+      "repository_url": "https://github.com/junichi-honda/hanako-bot",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
       "error": "No installable Release ZIP; source inspection only",
       "repository": "jzboy/haoge-ai",
       "repository_url": "https://github.com/jzboy/haoge-ai",
@@ -3311,10 +3335,6 @@
       "repository": "Kiranwin/hana-proactive",
       "repository_url": "https://github.com/Kiranwin/hana-proactive",
       "source": "discovered",
-      "source_indicators": [
-        "README.md",
-        "manifest.json"
-      ],
       "status": "blocked"
     },
     {
@@ -4095,6 +4115,39 @@
       "status": "blocked"
     },
     {
+      "error": "No stable Release; source inspection only",
+      "repository": "nanaiocom/GithubActionsManager",
+      "repository_url": "https://github.com/nanaiocom/GithubActionsManager",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "nanaiocom/hana-community-market",
+      "repository_url": "https://github.com/nanaiocom/hana-community-market",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "nanaiocom/HanakoSync",
+      "repository_url": "https://github.com/nanaiocom/HanakoSync",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
       "error": "Unsafe ZIP path, symlink or encrypted member: 'mcp\\\\remote\\\\artifact-core.mjs'",
       "repository": "ndshuge/micehole",
       "source": "discovered",
@@ -4865,39 +4918,6 @@
     },
     {
       "error": "No stable Release; source inspection only",
-      "repository": "nanaiocom/GithubActionsManager",
-      "repository_url": "https://github.com/nanaiocom/GithubActionsManager",
-      "source": "discovered",
-      "source_indicators": [
-        "README.md",
-        "package.json"
-      ],
-      "status": "blocked"
-    },
-    {
-      "error": "No stable Release; source inspection only",
-      "repository": "nanaiocom/hana-community-market",
-      "repository_url": "https://github.com/nanaiocom/hana-community-market",
-      "source": "discovered",
-      "source_indicators": [
-        "README.md"
-      ],
-      "status": "blocked"
-    },
-    {
-      "error": "No stable Release; source inspection only",
-      "repository": "nanaiocom/HanakoSync",
-      "repository_url": "https://github.com/nanaiocom/HanakoSync",
-      "source": "discovered",
-      "source_indicators": [
-        "README.md",
-        "manifest.json",
-        "package.json"
-      ],
-      "status": "blocked"
-    },
-    {
-      "error": "No stable Release; source inspection only",
       "repository": "self-code-j/openhanako-cosyvoice-qq-assistant",
       "repository_url": "https://github.com/self-code-j/openhanako-cosyvoice-qq-assistant",
       "source": "discovered",
@@ -5227,6 +5247,17 @@
       "release_url": "https://github.com/TheEarlyWinter/hana-paper-reader/releases/download/v0.9.0/hana-paper-reader-0.9.0.zip",
       "repository": "TheEarlyWinter/hana-paper-reader",
       "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "TheEarlyWinter/hanako-codex-bridge",
+      "repository_url": "https://github.com/TheEarlyWinter/hanako-codex-bridge",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
       "status": "blocked"
     },
     {
