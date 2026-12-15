@@ -13,6 +13,6 @@ discovery.json 记录每个仓库的发布、官方重复、部分成功或拦�
 
 ### 非标准发布包兼容
 
-扩大搜索到 hana-plugin、openhanako-plugin、hanaagent-plugin 主题以及 HanaAgent/openhanako 插件和应用名称、描述。无 .entry.json 时，单一正式 Release ZIP 必须含根目录 manifestVersion 2 的 manifest.json、已编译的 JS 入口、有效版本和完整 app/ 权限声明；依据 ZIP 实际 SHA-256 生成索引（发布者使用 GitHub 仓库 owner）。同 SHA-256 的重复附件选择标准文件名。旧版 v1、不同平台的多个包、只有源码的项目仍不直接上架，discovery.json 记录原因及可用下载链接或源码结构。不会下载执行或构建第三方源码，不宣称旧版兼容。自动校验不替代客户端真实安装测试。
+自动发现覆盖 hana-app、oh-apps、oh-plugin、hana-plugin、openhanako-plugin、hanaagent-plugin、hanako-app、hanako-plugin、openhanako-app 主题，以及 HanaAgent/openhanako 插件和应用名称、描述；补充 Hanako 仓库名称和 OpenHanako/HanaAgent README 搜索。主题查询最多 10 页，关键词查询每项最多 2 页（每页 100 个结果），排除 fork 和归档仓库，按仓库名去重。宽泛关键词可能命中非插件仓库，发现仅作为候选，仍须通过既有正式 Release 和安装包安全校验才可上架。无 .entry.json 时，单一正式 Release ZIP 必须含根目录 manifestVersion 2 的 manifest.json、已编译的 JS 入口、有效版本和完整 app/ 权限声明；依据 ZIP 实际 SHA-256 生成索引（发布者使用 GitHub 仓库 owner）。同 SHA-256 的重复附件选择标准文件名。旧版 v1、不同平台的多个包、只有源码的项目仍不直接上架，discovery.json 记录原因及可用下载链接或源码结构。不会下载执行或构建第三方源码，不宣称旧版兼容。自动校验不替代客户端真实安装测试。
 
 同一 Release 同时包含 App ZIP 和配套 Skill ZIP 时，逐包检查大小、SHA-256、路径与结构；仅在确认只有一个合格 App 且其他包具有明确 Skill 结构时上架 App，不自动发布 Skill。多个不同的 App 包或无法识别的附加包仍阻断。ZIP 安全检查会记录首个问题路径，不放宽路径约束。

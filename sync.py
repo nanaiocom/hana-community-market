@@ -308,9 +308,14 @@ def discover_repos(previous_report):
         add(repo)
     for row in previous_report.get('repositories', []):
         add(row.get('repository'))
-    queries = [(f'topic:{topic}', 10) for topic in ('hana-app', 'oh-apps', 'oh-plugin', 'hana-plugin', 'openhanako-plugin', 'hanaagent-plugin')]
-    queries += [(q, 2) for q in ('HanaAgent extension in:name,description', 'HanaAgent plugin in:name,description',
-                                  'openhanako app in:name,description', 'openhanako plugin in:name,description')]
+    queries = [(f'topic:{topic}', 10) for topic in (
+        'hana-app', 'oh-apps', 'oh-plugin', 'hana-plugin', 'openhanako-plugin', 'hanaagent-plugin',
+        'hanako-app', 'hanako-plugin', 'openhanako-app')]
+    queries += [(q, 2) for q in (
+        'HanaAgent extension in:name,description', 'HanaAgent plugin in:name,description',
+        'openhanako app in:name,description', 'openhanako plugin in:name,description',
+        'hanako in:name', 'openhanako in:readme', 'HanaAgent in:readme')]
+    # Broader search results are candidates only, never a shortcut around package validation.
     for query, pages in queries:
         try:
             for page in range(1, pages + 1):

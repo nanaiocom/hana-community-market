@@ -81,6 +81,47 @@ class SyncTest(unittest.TestCase):
         with patch('sync.get_json', return_value={'items': [{'full_name': 'author/old'}, {'full_name': 'New/Repo'}]}):
             self.assertEqual(discover_repos(report), {'author/old':'Author/Old', 'author/seen':'Author/Seen', 'new/repo':'New/Repo'})
 
+    def test_discovery_expanded_queries(self):
+        from urllib.parse import parse_qs, urlsplit
+        seen = []
+        sources = {
+            'topic:hanako-app': 'New/TopicApp',
+            'topic:hanako-plugin': 'New/TopicPlugin',
+            'topic:openhanako-app': 'New/OpenApp',
+            'hanako in:name': 'New/HanakoSync',
+            'openhanako in:readme': 'New/ReadmeApp',
+            'HanaAgent in:readme': 'new/readmeapp',
+        }
+        def search(url, **kwargs):
+            params = parse_qs(urlsplit(url).query)
+            q = params['q'][0]
+            self.assertTrue(q.endswith(' fork:false archived:false'))
+            self.assertTrue(kwargs['api'])
+            query = q.removesuffix(' fork:false archived:false')
+            seen.append(query)
+            return {'items': [{'full_name': sources[query]}] if query in sources else []}
+        with patch('sync.get_json', side_effect=search):
+            found = discover_repos({})
+        self.assertTrue(set(sources).issubset(seen))
+        self.assertIn('topic:hana-app', seen)
+        self.assertIn('openhanako plugin in:name,description', seen)
+        self.assertEqual(found, {repo.casefold(): repo for repo in list(sources.values())[:-1]})
+
+    def test_discovery_expanded_query_pagination_is_bounded(self):
+        from urllib.parse import parse_qs, urlsplit
+        pages = []
+        def search(url, **kwargs):
+            params = parse_qs(urlsplit(url).query)
+            if params['q'][0].startswith('hanako in:name '):
+                page = int(params['page'][0])
+                pages.append(page)
+                return {'items': [{'full_name': f'Owner/Repo{page}-{i}'} for i in range(100)]}
+            return {'items': []}
+        with patch('sync.get_json', side_effect=search):
+            found = discover_repos({})
+        self.assertEqual(pages, [1, 2])
+        self.assertEqual(len(found), 200)
+
     def test_discovery_failure_keeps_pending(self):
         with patch('sync.get_json', side_effect=OSError('offline')):
             self.assertEqual(discover_repos({'discovered_unapproved': ['Author/Old']}), {'author/old':'Author/Old'})
