@@ -1,48 +1,506 @@
 {
   "blocked_repositories": [],
   "discovered_unapproved": [
+    "1137663156-commits/hanako-openbiliclaw",
+    "147258369zhh-lgtm/lilimozi00",
+    "15072176/Hanako",
+    "17308265071-pixel/hana-max-thinking",
+    "17308265071-pixel/hana-minimal-mode",
+    "20090106-520/DeepSeek-GUI",
+    "227547089/HanakoAI-accessibility-reader",
+    "313qaq/VFW",
+    "4nubisr00t/secdeck",
+    "598829314/hana-session-sidecar",
+    "598829314/session-title-optimizer",
+    "643048695/token-gauge",
+    "711wc-hanako/711wc-hanako",
+    "921679297/openhanako",
+    "a13188087907/hana-pulse",
+    "a13188087907/hanaagent-html-anything",
+    "A1ether/magpie-plus",
+    "A982100/hanako",
+    "aaahana/hanakobox",
+    "Aaron1019-yth/agent_demo",
+    "acoolalien/brain-gym",
     "acoolalien/hanako-todo-plugin",
+    "acoolalien/hanako-tts",
+    "acoolalien/openhanako-changelog",
+    "acoolalien/self-evolve",
+    "adoublegirl-dev/memo",
+    "AdrianAndroid/DeepSeek-GUI",
+    "ahahou3/product_mng",
+    "AidenXu-1/SkillBox",
+    "Alex0921001/hanako-agent-monitor",
+    "andrew05060414/magpie",
+    "aniketkotal/hanako",
+    "anxujia/spiral-quiz",
+    "aohun/Echo",
+    "Arrokoth446/openhanako-ba-agents",
+    "aryan-megagroup/HANAKORI2",
+    "Asukaleo-aa/qiushi-systems-engineering",
+    "Autinight/token-tracker",
+    "avab22263-hash/Hanako",
+    "aymericdamien/TopDeepLearning",
+    "azzab/opencodex-desktop",
+    "b1ank1108/awesome-stars",
+    "BackEnd-marketopia/Hanakol",
+    "bananas212321/HanakoOS",
+    "Beautiful0407/hanako-local-bridge",
+    "bhfgeeichsolo3047-byte/hana-code-tasks",
+    "bhua7896/python-runner",
+    "BingL-Li/vision-translation",
+    "BitolaHacklab/Hanako",
+    "BlokyMose/Hanako",
+    "boyapril1025/hanako-mobile-lite",
     "BrainMozi/hana-reader",
+    "bruceyu0623/lu-xun-perspective-skill",
+    "cainiaoNO1/magpie-personal",
+    "CattieWish/Descendants-demo",
+    "cc3308/Ariescode",
+    "chaixiaotan123/magpie",
+    "chaolan2019/SCU-URP-plusplus",
+    "chen6896qqwee/PPXANS-Harness",
+    "chenbhao/ani",
+    "ChenYimo-QiYu/openHanako2026project",
+    "chenyjie/qimen-predict-skill",
+    "chinlinglain-collab/deepseek-whale-pet",
     "chinlinglain-collab/hanako-api-stability-plugin",
+    "CiferaTeam/awesome-agents-team",
+    "cjh-blip/cjh-agent-skills",
+    "CN-PlayerYe/huanshi",
+    "cnlemon66/DocuStack",
+    "cong-yuan/dsh-wasm-studio",
+    "cq0206/freemagpie",
+    "Cwentor/dsh-workbuddy-connect",
+    "CyangZhou/hanako-skill-forge",
+    "cymylive/projects",
+    "czj527/opencolorful",
+    "czj527/opencolorful2",
+    "danielrosehill/Personal-AI-Resources",
+    "Dasaml/hanakolbe",
+    "davncl-star/pet-physics-test",
+    "DeanSolutionsite/video-demo-kit",
+    "Desertro/rio-character-card",
+    "Devin-Light/literary-fanfic-orchestrator",
     "dongshuangcheng/cashier-drawer",
+    "Dragonzhi/itertrip-skill",
+    "drscrewdriver/dsh-mcp-registry",
+    "drscrewdriver/inferglow",
+    "duanzelas/HanakoAI-EX",
+    "dukawqxx/hanako",
+    "e33334204-ship-it/DeepSeek-Anka",
     "easonlao/hana-hindsight",
+    "Ebycow/hanako",
+    "el-hoshino/hanako",
+    "elbarto2m/Eternity-hanako",
+    "elbarto2m/Hanako",
+    "Enzo4G/fairy-pet",
+    "errsa521/antigravity-memory-sync",
+    "fangkuaizhu/hana-session-bridge",
+    "fatimohbakare219-source/hanako-",
+    "fc4it-k8s/hanako",
+    "Fisch03/Hanako-Discord",
+    "foreverhanakoo/hanako",
+    "fukata-bit/hanakoice",
+    "fusangKBZ/xiaoe-downloader",
+    "GanJuQY/approval-gate",
+    "GaoZhi-ui/shen-he-writing",
+    "GDY-HN/baihua-jiang-skill",
+    "GDY-HN/qq-chat-reader",
+    "GGGuYu/todopro",
+    "GGGuYu/video-learning-companion",
+    "givfei5-hash/openhanako-voiceloop-skill",
+    "givfei5-hash/rainy-night-mart",
+    "gkd2323c/clawd-hana-bridge",
+    "gkd2323c/continuous-presence",
+    "gkd2323c/memory-ingest",
+    "GlucoseHuang/agent-conversation-search",
+    "GOKORURI007/ruri-scoop",
+    "guincalo/Hanako",
+    "guincalo/HanakoDesktop",
+    "Guojiz/claude-desktop-tweak-models",
+    "Guojiz/llm-provider-compat",
+    "gusong1729/deep-reading",
+    "haicaodang123/Hanako",
+    "hainiya/sci-log",
+    "han-kun-007/hanako",
+    "hana-k0/HanakoHayakawa",
+    "hanako-101/hanako-101",
+    "Hanako-777/Antigravity-Token-Plugin",
+    "Hanako-777/arknights_draw",
+    "hanako-eo/arsenic",
+    "hanako-eo/jash",
+    "hanako-exe963/hanako-exe963",
+    "Hanako-Health/RTFView-iOS",
+    "hanako-kobayashi1026/hanako-kobayashi1026",
+    "hanako0311/hanako0311",
+    "Hanako10/Hanako10",
+    "Hanako1211/Hanako1211",
+    "hanako123/hanako123",
+    "hanako12345/hanako12345",
+    "Hanako1666/Hanako1666",
+    "hanako168/hanakoTest",
+    "Hanako190/Hanako190",
+    "hanako2106/hanako2106",
+    "Hanako29322/Hanako29322",
+    "Hanako3/Hanako3",
+    "Hanako56/Hanako56",
+    "Hanako616/Hanako616",
+    "Hanako69/Hanako69",
+    "hanako820/hanako",
+    "Hanako971/Hanako971",
+    "hanakoai001-png/hanako",
+    "HanakoAii/HanakoAii",
+    "HanakoAii/HanakoAii.github.io",
+    "hanakoairi/hanakoairi",
+    "HanakoBlossom/HanakoBlossom",
+    "hanakobunni4l1fe/hanakobunni4l1fe",
+    "Hanakochann/hanako",
+    "Hanakoco/Hanakoco",
+    "hanakofrossard/hanakofrossard",
+    "hanakogo/hanakoutilgo",
+    "hanakohappy/hanakohappy",
+    "hanakoHHRP/hanakoHHRP.github.io",
+    "hanakohmura/hanakohmura",
+    "HanakoHung/HanakoHung",
+    "HanakoIwagasaki/HanakoIwagasaki",
+    "Hanakok1214/Hanakok",
+    "HanakoKen/HanakoKen",
+    "hanakokn/hanakokn",
+    "hanakokoizumi/hanakokoizumi",
+    "Hanakokun1/Hanakokun1",
+    "HanakoLabs/HanakoLabs",
+    "hanakolllgg/hanakolllgg",
+    "hanakomisa/hanakomisa.github.io",
+    "hanakonako42/hanakonako42",
+    "Hanakoneesan/Hanakoneesan",
+    "Hanakooky/Hanakooky",
+    "HanakoRico/HanakoRico.github.io",
+    "Hanakorov/Hanakorov",
+    "hanakoSAMP/hanakoSAMP",
+    "hanakotobablog/hanakotobablog",
+    "hanakoweb/hanako.tomita",
+    "HanakoYS/HanakoYS",
+    "HarrySunV9x/hanakoi-jenkins",
+    "HarrySunV9x/hanakoiStewardHarmony",
     "hayou2002/codex-reading-app",
+    "hayou2002/dsh-hana",
+    "hayou2002/dsh-hana-cards",
+    "hayou2002/dsh-hana-media",
+    "hayou2002/dsh-hana-ui",
     "hayou2002/hana-recipe-flow",
     "hayou2002/hana-toolkit",
     "hayou2002/hana-voice-input",
     "hayou2002/wf-hana-app",
+    "hengshizhi/openhanako",
+    "henrykwokks/magpie",
+    "hevelinduarte002/Hanako",
+    "HMWRaniki/TARO-HANAKO",
+    "honako08/HANAKO",
+    "hsz1273327/hanako-bambu-printer-console",
+    "hsz1273327/hanako-code-shiftboss",
+    "hsz1273327/hanako-image-trim",
+    "hsz1273327/openkatsura",
+    "huanyu16/agent-skills",
+    "huanyu16/bypass",
+    "huanyu16/hanako-web-access",
+    "huanyu16/openhanako-autotrader",
+    "huaqiang-huang/moonperch",
+    "huudanh1906/Hanakoishi",
+    "huzhengcai471-crypto/dsh-workbuddy-connect-fork",
     "hyjump/hanako-bilibili-intake",
+    "hyjump/hanako-rss",
+    "iamhanaperez/Hanako",
+    "ieasir/Openpluto",
+    "IIM-Coding-Digital-Innovation/design-patterns-HanakoMrzz",
+    "imsai-sh/awesome-deepseek-harness-plugins",
+    "imShangLi/full-access-guardian",
+    "imShangLi/full-access-guardian-zcode",
+    "inao787/hanakocfg",
+    "INKT-love/HanakoAI",
+    "inscripoem/magpie-lite",
+    "IridescentM/openhanako",
+    "istoo/owl",
+    "izuku-mii/HanakoBotz",
+    "jasonou903-hash/hana-skill-index",
+    "ji-or-ji/desk-ink",
+    "ji-or-ji/hana-admin-shell",
+    "ji-or-ji/ji-or-ji-shop",
+    "jianjungki/PengCodex",
+    "JieKiYu/HanakoPro",
+    "jieni-gaoshou/jiexiaoni",
+    "jingqiu2180/openshadow",
+    "joaquimnet/hanako",
+    "JohnnyClaudeCh/openhanako-nas-connect",
+    "JohnnyClaudeCh/openhanako-nas-deploy",
+    "josephtjoa4878/Hanakohanazawa",
+    "joyven/taotu",
+    "JularDepick/Maix-Agent",
+    "jzboy/haoge-ai",
+    "kabutinhodubs/Hanako",
+    "Kalamari2002/Hanako",
+    "kaprids/Elara",
+    "KarynaSakura/Hanako",
+    "KavingaMediaUnit/hanakorean-",
+    "kennylo-can/firefly-wrap-tool",
+    "kentchuang/awesome-github-tools-ai",
+    "KentwareDemo/openhanako",
     "KhalilYamber/hana-dsh-bridge",
+    "Khooidznhat/Hanakobot",
+    "Killin-7/novel-vault",
+    "kimmichh/hanakol",
+    "Kiranwin/hana-proactive",
+    "kostanjevechana-cell/hanakostanjevec",
+    "kostanjevechana-cell/hanakostanjevec1",
+    "Kosty374/hanako.jutsu",
+    "KSKOOO/HanaIDE",
+    "kthvln/Hanako",
+    "ktvankirk/hanakojan",
+    "kunkun65721/Hanako",
+    "latentide/latentide-desktop",
     "LazyHashBrown/Video-Analyzer",
+    "lechan775/cnki-vip-reader",
+    "leiyuchun2008/magpie-desktop",
+    "Libai-88/-Couple",
+    "lichangjiang932-ship-it/Gugo",
+    "lightconsen/kiwano",
     "liliMozi/OH-Plugins",
+    "liliMozi/openhanako",
+    "liliMozi/university-info-skill",
+    "lin666hub/dsh-workbuddy-connect-fixed",
+    "Lingard106/SKILL-for-CQUer",
+    "LinnnnYue/dsh-card",
+    "LIU-31415/hana-research",
+    "liuGuanYi-hub/dsh-workbuddyConnect",
+    "liupanaibiyao-maker/magpie",
+    "liuzq1103/ScriptableTokenWidgets",
+    "LJY-YL/dsh-workbuddy-connect",
+    "LK-BLOG/LK-BLOG",
+    "longge1213812138/dsh-workbuddy-connect",
+    "longhz/minimax-mcp",
+    "longtinchan51-ai/hanako",
+    "lorryjovens-hub/hanako-agent-LAAP",
+    "Losii-L/SoulCraft",
+    "LOVEYUE40/DeepseekHarness-Desktop",
+    "ltfourrier/hanako",
+    "LuluaneS/native-windows-codex-claude-keepalive",
+    "luqmansen/Hanako",
+    "LynnMerkyor/Lynn",
+    "MadiGaming/hanakotranscripts",
+    "Magnemomet/Hana-Poworkbench",
+    "maheshre/hanakonda",
+    "Marketopiateam/Hanakol",
+    "masatoru/Hanako",
+    "Mayonier/HanakolEh2",
+    "MDx-MoJe/hana-usage-dashboard",
+    "megalovaniawj/hanakotoba",
+    "mengtian999/bitjarvis",
+    "mensetsu0101/hanako",
     "Meorny/hub-index",
+    "MerkyorLynn/Lynn",
     "miaoyongxu/hana-magpie",
+    "Miruko2/hanakos-android",
+    "Mo1ssanite/video-digest",
+    "moononnn/DeepSeek-Harness-Hanako-Memory",
     "moononnn/hanabrew",
     "moononnn/hanako-biaoqingbao",
     "moononnn/hanako-jieyuhua",
     "moononnn/hanako-moxingxia",
     "moononnn/hanako-shiguangji",
     "moononnn/Hanako-tigexing",
+    "moononnn/pingpingli",
     "moononnn/xianbuzhu",
     "moononnn/xieyihui",
     "moononnn/zaiganma",
+    "Moqim-Flourite/openhanako_to_myubuntu",
+    "Mxvieee/hanako",
+    "mxyhi/token_proxy",
+    "myOpenSource12/hanakoFirstWorking",
+    "Mypenfly/hana-theme-for-dsh",
+    "Nagoru24/Hanako",
+    "Nakmura0121/TAROtoHANAKO",
+    "NAMEWTA/learning-open-code",
+    "ndshuge/micehole",
+    "NewGoodVV110/yijie-ai",
+    "nico-zhuang/idea-to-evidence",
+    "Nico0713520/dsh-research",
+    "Nico0713520/universal-computer-use",
+    "NikAlex09/HanakoList",
+    "nl-hanako/hanako",
+    "nonniya/hanakotoba",
+    "Nshikawakazuki/HANAKO",
+    "numberri/hanakobot",
     "Nyasers/GitHana",
+    "Nyasers/github-hanako",
     "Nyasers/hana-remote-dev",
     "Nyasers/hana-run-code",
     "Nyasers/rules-injector",
+    "Nyasers/toys",
+    "okieri-m/hanako",
+    "omae11/hanako-skills",
+    "onceblue59/Hana-Tavern",
+    "oo0speed0oo/Hanako",
+    "openbenpayai/magpie-plus",
+    "openhanako-labs/.github",
+    "openhanako-labs/oc-pet",
     "openhanako-labs/openhanako-crystal-speech",
+    "openhanako-labs/openhanako-handwriting",
+    "openhanako-labs/openhanako-legado",
+    "openhanako-labs/openhanako-moshu",
+    "openhanako-labs/openhanako-time-tracker",
+    "OrlandoZh/HanacoPlugin",
+    "OTalDoObama/HanakoBot",
+    "Peipeich/Hanakotoba",
+    "penniey/Hanakotoba",
+    "Peppermeow29/Hanako-BMB-Agent",
+    "perinchiang/all-in-one-llm-wiki",
+    "PerpperQAQ/video-transcript",
+    "peter00101/canopy-community",
     "phantomglowmoonlight-lang/taskloop",
+    "Philosoph228/hanako",
+    "PipyNFT/Hanako",
+    "pisxmelogxgg/hanakokun___tag",
+    "plfccc/nikou-magpie",
+    "pomansoftware/Hanako",
+    "pomansoftware/HanakoSource",
+    "Prcentos/article",
+    "purp1e-bk/resume-builder",
+    "qfilianp/hanako",
+    "QianLongGit/magpie",
     "qianshanfengyu/qianshanfengyu",
+    "qianyumeng0228/dsh-model-full",
+    "qingmowq/dsh-dan-browser",
+    "QirangMilco/Crai",
+    "randomartlab/cnki-deepsearch",
+    "reason-machines/trending-skills",
+    "ReemRashwan/mentorship_hanakoleh",
+    "rehua7686/magpie",
+    "reo-agi/esp32-s3-usb-mic",
+    "RmagSky/magpie",
+    "RobertoHortaFilho/Jibaku-Shounen-Hanako-kun-Hanako",
+    "roiding/Pica",
+    "Sabry50/Hanakol2ah",
+    "SakuraSoul-Leaf/TernaryBonsai-KVMem-ROCm",
+    "samsatop654-wq/Hanakomq",
+    "sansirou/hanako",
+    "SatoriAx/HanaMobile",
+    "scanfcccc/bridge-scheduler",
+    "scanfcccc/searxng-search",
+    "SculptureTime/GithubActionsManager",
+    "SculptureTime/hana-community-market",
+    "SculptureTime/HanakoSync",
+    "self-code-j/openhanako-cosyvoice-qq-assistant",
+    "senlib/looply",
+    "senlib/qqmusic-unlocker",
+    "shenmingganlin/hana-desktop-orchestrator",
+    "shenmingganlin/notification-hub-vnext",
+    "shiro123444/deepwork2api",
+    "shota-mk/hanakotoba-garden",
+    "shotgunck/hanako",
     "Shunjun/hanako-plugin-code-agent",
+    "simlerick/dsh-hanako-memory",
+    "Sizcocompany/Hanakol-2ah-1",
+    "SPOWERLUCK/hanako-",
+    "SumDeluxe/HanakoBot-WhatsApp",
+    "sunagou-tech/hanakoi",
+    "SuYouRyo/dsh-workbuddy-connect",
+    "svier0/hanako-gitcoauthor",
+    "synopackageland/syno-pkg-magpie",
+    "taigumimiss/Hanako",
+    "taizheer002/PromptShelf-on-Hanako",
     "tareusgf-jpg/hana-canvas-adapter",
+    "tareusgf-jpg/hanako-dsh-adapter",
+    "Tat-Akat-153/factorio-ai-builder",
+    "TaugXn/CommandLens",
+    "TheEarlyWinter/chemeng-literature-search",
+    "TheEarlyWinter/hana-computer-use-linux-guide",
+    "TheEarlyWinter/hana-mobile-client",
     "TheEarlyWinter/hana-paper-reader",
+    "TheEarlyWinter/origin-mcp-transfer-kit",
+    "TheEarlyWinter/summary",
+    "TheEarlyWinter/TheEarlyWinter",
     "TheEarlyWinter/twinkstar-web-access",
+    "TheEarlyWinter/vps-monitor",
+    "TheEarlyWinter/word-preview",
+    "theinfinitydev/infinity-toolbox",
+    "themfuck/hanako",
     "tiancuocuo/hanaagent-ssh-remote",
+    "tmysit47-blip/hanako",
+    "tmysit47-blip/hanako1",
+    "tmysit47-blip/hanako2",
+    "tom2rd/hanakotech",
+    "totallytomato29/hanako",
+    "toZyn/HanakoBot-MD",
+    "toZyn/HanakoMD",
+    "Tsungloong/LearnOS",
+    "Tsungloong/myhanako",
+    "tuziapi/tuzi-magpie",
+    "twataru0129-dot/hanakotoba",
+    "Tylar1108/Hanako",
+    "unasuke/hanako",
+    "v20227/hana-adaptive-team",
+    "VickySakura/HanakoSakura.github.io",
+    "Vijay8376/Hanakoloid",
+    "vincentkoc/tokenjuice",
+    "VkRainB/github-star-lists",
+    "VoxNut/HanaKotoba",
+    "wahyusugiharto/Hanako",
+    "wangliang765/magpie",
+    "WangRongsheng/awesome-LLM-resources",
+    "warm3snow/magpie",
+    "web-logs2/HanakoSakura",
+    "Wellux/awesome-agent-os",
+    "WhisprWhispr/hanako",
+    "wibushin858/hanako",
+    "Wiedonttalk/dsh-hana-appearance",
+    "WingDr/openclaw-hanako-panel",
+    "wise122/hanako",
+    "wlop10124/Personal-Engineering-System",
+    "wsl189/openhanako-claude",
+    "wszbdy/hana-baoku",
+    "wustar1109/Friday",
+    "wustar1109/Nayako-Image-Studio-",
+    "wustar1109/openhanako-0.237.19-wutest",
+    "wuxiy/magpie",
     "X-J-S-C/openmontage-studio",
+    "XcellM/HanakoAllison",
+    "Xin-zimu/dsh-workbuddy-connect-fixed",
+    "xinjiprincess/1token-magpie",
+    "xue-ding-e/Magpie-Next",
+    "xugaoyang01/hanako",
+    "xunshenwu-eng/knowledge-handbook",
+    "XUX-XUX/token-dashboard",
+    "Xwilarg/Hanako",
+    "xxcxcc/Sinowork",
     "xxisme/hana-weread",
+    "xxxhh336/dream-work-theme",
+    "xz1154992799/Agency-Agents-hana",
+    "XZJ-top/zotero-obsidian-paper-workflow",
+    "yashirone/hanako",
+    "yetone/magpie",
+    "YiShu5/YiShu",
+    "yjh051108/yuedu",
     "Yourleler/Enigma-desktop",
+    "Youssef0Eldeeb/Hanakol-Aah",
     "yueeeee8588/bilibili-learner",
-    "yueeeee8588/choice-cards"
+    "yueeeee8588/choice-cards",
+    "yweilai77-dev/Glosser",
+    "yweilai77-dev/rp1-rocket-designer",
+    "zazzzzzzz/Dream-Work-Theme",
+    "zeenhamdan123/Hanakoo",
+    "zengyi-thinking/Lumora",
+    "zhang8019/hank-knowledge",
+    "zhigong0506/hana-window-capture",
+    "Zhiyuan-Fan/Awesome-DeepSeek-Harness-Plugins",
+    "zhsama/magpie-build",
+    "ZS520L/HanakoPro",
+    "zwh9029/VTuberSoulExtractor",
+    "ZXcharT/onechartlab-skills",
+    "ZXcharT/onechartlab-slides",
+    "zxdwhda/hanaagent",
+    "zxly1351633409-crypto/shiyuan-core",
+    "zyf2007/HanakoAI",
+    "ZYY0234/xiaolemi-hana-plugin"
   ],
   "official_comparison_available": true,
   "repositories": [
@@ -157,6 +615,17 @@
       "validated_entries": 0
     },
     {
+      "error": "No stable Release; source inspection only",
+      "repository": "1137663156-commits/hanako-openbiliclaw",
+      "repository_url": "https://github.com/1137663156-commits/hanako-openbiliclaw",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json"
+      ],
+      "status": "blocked"
+    },
+    {
       "also_in_global": [
         "app/hana-excalidraw"
       ],
@@ -177,9 +646,318 @@
       "validated_entries": 0
     },
     {
+      "error": "No stable Release; source inspection only",
+      "repository": "147258369zhh-lgtm/lilimozi00",
+      "repository_url": "https://github.com/147258369zhh-lgtm/lilimozi00",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "15072176/Hanako",
+      "repository_url": "https://github.com/15072176/Hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "Unsafe ZIP path, symlink or encrypted member: 'extensions\\\\max-thinking.js'",
+      "repository": "17308265071-pixel/hana-max-thinking",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "Unsafe ZIP path, symlink or encrypted member: 'commands\\\\minimal.js'",
+      "repository": "17308265071-pixel/hana-minimal-mode",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "also_in_global": [
+        "skill/download"
+      ],
+      "errors": [],
+      "repository": "1818GE/download-skill",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
+    },
+    {
+      "also_in_global": [
+        "skill/route-planner-amap"
+      ],
+      "errors": [],
+      "repository": "1818GE/route-planner-amap",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "20090106-520/DeepSeek-GUI",
+      "repository_url": "https://github.com/20090106-520/DeepSeek-GUI",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "227547089/HanakoAI-accessibility-reader",
+      "repository_url": "https://github.com/227547089/HanakoAI-accessibility-reader",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "app"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "313qaq/VFW",
+      "repository_url": "https://github.com/313qaq/VFW",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "app"
+      ],
+      "status": "blocked"
+    },
+    {
+      "also_in_global": [
+        "app/hanako-runtime-learner"
+      ],
+      "errors": [],
+      "repository": "326sun/runtime-learner-hanako",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "4nubisr00t/secdeck",
+      "repository_url": "https://github.com/4nubisr00t/secdeck",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "598829314/hana-session-sidecar",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "598829314/session-title-optimizer",
+      "repository_url": "https://github.com/598829314/session-title-optimizer",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "643048695/token-gauge",
+      "repository_url": "https://github.com/643048695/token-gauge",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "app"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "711wc-hanako/711wc-hanako",
+      "repository_url": "https://github.com/711wc-hanako/711wc-hanako",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "921679297/openhanako",
+      "repository_url": "https://github.com/921679297/openhanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "a13188087907/hana-pulse",
+      "repository_url": "https://github.com/a13188087907/hana-pulse",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "Unsafe ZIP path, symlink or encrypted member: 'assets\\\\page.js'",
+      "repository": "a13188087907/hanaagent-html-anything",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "A1ether/magpie-plus",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "A982100/hanako",
+      "repository_url": "https://github.com/A982100/hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "aaahana/hanakobox",
+      "repository_url": "https://github.com/aaahana/hanakobox",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Aaron1019-yth/agent_demo",
+      "repository_url": "https://github.com/Aaron1019-yth/agent_demo",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "acoolalien/brain-gym",
+      "repository_url": "https://github.com/acoolalien/brain-gym",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json"
+      ],
+      "status": "blocked"
+    },
+    {
       "error": "Unsafe ZIP path, symlink or encrypted member: 'todo\\\\index.js'",
       "repository": "acoolalien/hanako-todo-plugin",
       "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "acoolalien/hanako-tts",
+      "repository_url": "https://github.com/acoolalien/hanako-tts",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "acoolalien/openhanako-changelog",
+      "repository_url": "https://github.com/acoolalien/openhanako-changelog",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "acoolalien/self-evolve",
+      "repository_url": "https://github.com/acoolalien/self-evolve",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "adoublegirl-dev/memo",
+      "repository_url": "https://github.com/adoublegirl-dev/memo",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "AdrianAndroid/DeepSeek-GUI",
+      "repository_url": "https://github.com/AdrianAndroid/DeepSeek-GUI",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "ahahou3/product_mng",
+      "repository_url": "https://github.com/ahahou3/product_mng",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "AidenXu-1/SkillBox",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Alex0921001/hanako-agent-monitor",
+      "repository_url": "https://github.com/Alex0921001/hanako-agent-monitor",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json",
+        "package.json"
+      ],
       "status": "blocked"
     },
     {
@@ -193,9 +971,353 @@
       "validated_entries": 0
     },
     {
+      "error": "No stable Release; source inspection only",
+      "repository": "andrew05060414/magpie",
+      "repository_url": "https://github.com/andrew05060414/magpie",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "aniketkotal/hanako",
+      "repository_url": "https://github.com/aniketkotal/hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "anxujia/spiral-quiz",
+      "repository_url": "https://github.com/anxujia/spiral-quiz",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "aohun/Echo",
+      "repository_url": "https://github.com/aohun/Echo",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Arrokoth446/openhanako-ba-agents",
+      "repository_url": "https://github.com/Arrokoth446/openhanako-ba-agents",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "aryan-megagroup/HANAKORI2",
+      "repository_url": "https://github.com/aryan-megagroup/HANAKORI2",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Asukaleo-aa/qiushi-systems-engineering",
+      "repository_url": "https://github.com/Asukaleo-aa/qiushi-systems-engineering",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "also_in_global": [],
+      "errors": [],
+      "repository": "Autinight/hana-math",
+      "source": "discovered",
+      "status": "published",
+      "validated_entries": 1
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Autinight/token-tracker",
+      "repository_url": "https://github.com/Autinight/token-tracker",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "app",
+        "manifest.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "avab22263-hash/Hanako",
+      "repository_url": "https://github.com/avab22263-hash/Hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "aymericdamien/TopDeepLearning",
+      "repository_url": "https://github.com/aymericdamien/TopDeepLearning",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "azzab/opencodex-desktop",
+      "repository_url": "https://github.com/azzab/opencodex-desktop",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "b1ank1108/awesome-stars",
+      "repository_url": "https://github.com/b1ank1108/awesome-stars",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "BackEnd-marketopia/Hanakol",
+      "repository_url": "https://github.com/BackEnd-marketopia/Hanakol",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "bananas212321/HanakoOS",
+      "repository_url": "https://github.com/bananas212321/HanakoOS",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "Beautiful0407/hanako-local-bridge",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "bhfgeeichsolo3047-byte/hana-code-tasks",
+      "repository_url": "https://github.com/bhfgeeichsolo3047-byte/hana-code-tasks",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "bhua7896/python-runner",
+      "repository_url": "https://github.com/bhua7896/python-runner",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "BingL-Li/vision-translation",
+      "repository_url": "https://github.com/BingL-Li/vision-translation",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "BitolaHacklab/Hanako",
+      "repository_url": "https://github.com/BitolaHacklab/Hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "BlokyMose/Hanako",
+      "repository_url": "https://github.com/BlokyMose/Hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "boyapril1025/hanako-mobile-lite",
+      "repository_url": "https://github.com/boyapril1025/hanako-mobile-lite",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
       "error": "Unsafe ZIP path, symlink or encrypted member: 'assets\\\\collapse-wave.png'",
       "repository": "BrainMozi/hana-reader",
       "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "bruceyu0623/lu-xun-perspective-skill",
+      "repository_url": "https://github.com/bruceyu0623/lu-xun-perspective-skill",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "cainiaoNO1/magpie-personal",
+      "repository_url": "https://github.com/cainiaoNO1/magpie-personal",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "CattieWish/Descendants-demo",
+      "repository_url": "https://github.com/CattieWish/Descendants-demo",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "cc3308/Ariescode",
+      "repository_url": "https://github.com/cc3308/Ariescode",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "chaixiaotan123/magpie",
+      "repository_url": "https://github.com/chaixiaotan123/magpie",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "chaolan2019/SCU-URP-plusplus",
+      "repository_url": "https://github.com/chaolan2019/SCU-URP-plusplus",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "chen6896qqwee/PPXANS-Harness",
+      "repository_url": "https://github.com/chen6896qqwee/PPXANS-Harness",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "chenbhao/ani",
+      "repository_url": "https://github.com/chenbhao/ani",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "ChenYimo-QiYu/openHanako2026project",
+      "repository_url": "https://github.com/ChenYimo-QiYu/openHanako2026project",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "chenyjie/qimen-predict-skill",
+      "repository_url": "https://github.com/chenyjie/qimen-predict-skill",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "chinlinglain-collab/deepseek-whale-pet",
+      "repository_url": "https://github.com/chinlinglain-collab/deepseek-whale-pet",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
       "status": "blocked"
     },
     {
@@ -206,6 +1328,181 @@
       "source_indicators": [
         "README.md",
         "manifest.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "CiferaTeam/awesome-agents-team",
+      "repository_url": "https://github.com/CiferaTeam/awesome-agents-team",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "cjh-blip/cjh-agent-skills",
+      "repository_url": "https://github.com/cjh-blip/cjh-agent-skills",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "CN-PlayerYe/huanshi",
+      "repository_url": "https://github.com/CN-PlayerYe/huanshi",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "cnlemon66/DocuStack",
+      "repository_url": "https://github.com/cnlemon66/DocuStack",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "cong-yuan/dsh-wasm-studio",
+      "repository_url": "https://github.com/cong-yuan/dsh-wasm-studio",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "cq0206/freemagpie",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "Cwentor/dsh-workbuddy-connect",
+      "repository_url": "https://github.com/Cwentor/dsh-workbuddy-connect",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "CyangZhou/hanako-skill-forge",
+      "repository_url": "https://github.com/CyangZhou/hanako-skill-forge",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "cymylive/projects",
+      "repository_url": "https://github.com/cymylive/projects",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "czj527/opencolorful",
+      "repository_url": "https://github.com/czj527/opencolorful",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "czj527/opencolorful2",
+      "repository_url": "https://github.com/czj527/opencolorful2",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "danielrosehill/Personal-AI-Resources",
+      "repository_url": "https://github.com/danielrosehill/Personal-AI-Resources",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Dasaml/hanakolbe",
+      "repository_url": "https://github.com/Dasaml/hanakolbe",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "davncl-star/pet-physics-test",
+      "repository_url": "https://github.com/davncl-star/pet-physics-test",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "DeanSolutionsite/video-demo-kit",
+      "repository_url": "https://github.com/DeanSolutionsite/video-demo-kit",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Desertro/rio-character-card",
+      "repository_url": "https://github.com/Desertro/rio-character-card",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Devin-Light/literary-fanfic-orchestrator",
+      "repository_url": "https://github.com/Devin-Light/literary-fanfic-orchestrator",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
       ],
       "status": "blocked"
     },
@@ -225,6 +1522,70 @@
     },
     {
       "error": "No stable Release; source inspection only",
+      "repository": "Dragonzhi/itertrip-skill",
+      "repository_url": "https://github.com/Dragonzhi/itertrip-skill",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "drscrewdriver/dsh-mcp-registry",
+      "repository_url": "https://github.com/drscrewdriver/dsh-mcp-registry",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "drscrewdriver/inferglow",
+      "repository_url": "https://github.com/drscrewdriver/inferglow",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "duanzelas/HanakoAI-EX",
+      "repository_url": "https://github.com/duanzelas/HanakoAI-EX",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "app"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "dukawqxx/hanako",
+      "repository_url": "https://github.com/dukawqxx/hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "e33334204-ship-it/DeepSeek-Anka",
+      "repository_url": "https://github.com/e33334204-ship-it/DeepSeek-Anka",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
       "repository": "easonlao/hana-hindsight",
       "repository_url": "https://github.com/easonlao/hana-hindsight",
       "source": "discovered",
@@ -232,6 +1593,51 @@
         "README.md",
         "manifest.json",
         "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "Ebycow/hanako",
+      "repository_url": "https://github.com/Ebycow/hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "el-hoshino/hanako",
+      "repository_url": "https://github.com/el-hoshino/hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "elbarto2m/Eternity-hanako",
+      "repository_url": "https://github.com/elbarto2m/Eternity-hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "elbarto2m/Hanako",
+      "repository_url": "https://github.com/elbarto2m/Hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
       ],
       "status": "blocked"
     },
@@ -246,6 +1652,164 @@
       "validated_entries": 0
     },
     {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "Enzo4G/fairy-pet",
+      "repository_url": "https://github.com/Enzo4G/fairy-pet",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "errsa521/antigravity-memory-sync",
+      "repository_url": "https://github.com/errsa521/antigravity-memory-sync",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "fangkuaizhu/hana-session-bridge",
+      "repository_url": "https://github.com/fangkuaizhu/hana-session-bridge",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "fatimohbakare219-source/hanako-",
+      "repository_url": "https://github.com/fatimohbakare219-source/hanako-",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "fc4it-k8s/hanako",
+      "repository_url": "https://github.com/fc4it-k8s/hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Fisch03/Hanako-Discord",
+      "repository_url": "https://github.com/Fisch03/Hanako-Discord",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "foreverhanakoo/hanako",
+      "repository_url": "https://github.com/foreverhanakoo/hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "fukata-bit/hanakoice",
+      "repository_url": "https://github.com/fukata-bit/hanakoice",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "fusangKBZ/xiaoe-downloader",
+      "repository_url": "https://github.com/fusangKBZ/xiaoe-downloader",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "GanJuQY/approval-gate",
+      "repository_url": "https://github.com/GanJuQY/approval-gate",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "GaoZhi-ui/shen-he-writing",
+      "repository_url": "https://github.com/GaoZhi-ui/shen-he-writing",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "GDY-HN/baihua-jiang-skill",
+      "repository_url": "https://github.com/GDY-HN/baihua-jiang-skill",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "GDY-HN/qq-chat-reader",
+      "repository_url": "https://github.com/GDY-HN/qq-chat-reader",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "GGGuYu/todopro",
+      "repository_url": "https://github.com/GGGuYu/todopro",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "GGGuYu/video-learning-companion",
+      "repository_url": "https://github.com/GGGuYu/video-learning-companion",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
       "also_in_global": [
         "app/voiceloop"
       ],
@@ -256,9 +1820,60 @@
       "validated_entries": 0
     },
     {
+      "error": "No stable Release; source inspection only",
+      "repository": "givfei5-hash/openhanako-voiceloop-skill",
+      "repository_url": "https://github.com/givfei5-hash/openhanako-voiceloop-skill",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "givfei5-hash/rainy-night-mart",
+      "repository_url": "https://github.com/givfei5-hash/rainy-night-mart",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "gkd2323c/clawd-hana-bridge",
+      "repository_url": "https://github.com/gkd2323c/clawd-hana-bridge",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
       "also_in_global": [],
       "errors": [],
       "repository": "gkd2323c/completion-guard",
+      "source": "discovered",
+      "status": "published",
+      "validated_entries": 1
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "gkd2323c/continuous-presence",
+      "repository_url": "https://github.com/gkd2323c/continuous-presence",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "also_in_global": [],
+      "errors": [],
+      "repository": "gkd2323c/hana-media-model-bridge",
       "source": "discovered",
       "status": "published",
       "validated_entries": 1
@@ -272,12 +1887,644 @@
       "validated_entries": 1
     },
     {
+      "error": "No stable Release; source inspection only",
+      "repository": "gkd2323c/memory-ingest",
+      "repository_url": "https://github.com/gkd2323c/memory-ingest",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json"
+      ],
+      "status": "blocked"
+    },
+    {
       "also_in_global": [],
       "errors": [],
       "repository": "gkd2323c/mood-guard",
       "source": "discovered",
       "status": "published",
       "validated_entries": 1
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "GlucoseHuang/agent-conversation-search",
+      "repository_url": "https://github.com/GlucoseHuang/agent-conversation-search",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "GOKORURI007/ruri-scoop",
+      "repository_url": "https://github.com/GOKORURI007/ruri-scoop",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "guincalo/Hanako",
+      "repository_url": "https://github.com/guincalo/Hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "guincalo/HanakoDesktop",
+      "repository_url": "https://github.com/guincalo/HanakoDesktop",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Guojiz/claude-desktop-tweak-models",
+      "repository_url": "https://github.com/Guojiz/claude-desktop-tweak-models",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Guojiz/llm-provider-compat",
+      "repository_url": "https://github.com/Guojiz/llm-provider-compat",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "gusong1729/deep-reading",
+      "repository_url": "https://github.com/gusong1729/deep-reading",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "also_in_global": [
+        "app/magpie-hana"
+      ],
+      "errors": [],
+      "repository": "H-i-m-s/magpie-hana",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "haicaodang123/Hanako",
+      "repository_url": "https://github.com/haicaodang123/Hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hainiya/sci-log",
+      "repository_url": "https://github.com/hainiya/sci-log",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "han-kun-007/hanako",
+      "repository_url": "https://github.com/han-kun-007/hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hana-k0/HanakoHayakawa",
+      "repository_url": "https://github.com/hana-k0/HanakoHayakawa",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanako-101/hanako-101",
+      "repository_url": "https://github.com/hanako-101/hanako-101",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanako-777/Antigravity-Token-Plugin",
+      "repository_url": "https://github.com/Hanako-777/Antigravity-Token-Plugin",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanako-777/arknights_draw",
+      "repository_url": "https://github.com/Hanako-777/arknights_draw",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanako-eo/arsenic",
+      "repository_url": "https://github.com/hanako-eo/arsenic",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanako-eo/jash",
+      "repository_url": "https://github.com/hanako-eo/jash",
+      "source": "discovered",
+      "source_indicators": [
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanako-exe963/hanako-exe963",
+      "repository_url": "https://github.com/hanako-exe963/hanako-exe963",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanako-Health/RTFView-iOS",
+      "repository_url": "https://github.com/Hanako-Health/RTFView-iOS",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanako-kobayashi1026/hanako-kobayashi1026",
+      "repository_url": "https://github.com/hanako-kobayashi1026/hanako-kobayashi1026",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanako0311/hanako0311",
+      "repository_url": "https://github.com/hanako0311/hanako0311",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanako10/Hanako10",
+      "repository_url": "https://github.com/Hanako10/Hanako10",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanako1211/Hanako1211",
+      "repository_url": "https://github.com/Hanako1211/Hanako1211",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanako123/hanako123",
+      "repository_url": "https://github.com/hanako123/hanako123",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanako12345/hanako12345",
+      "repository_url": "https://github.com/hanako12345/hanako12345",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanako1666/Hanako1666",
+      "repository_url": "https://github.com/Hanako1666/Hanako1666",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanako168/hanakoTest",
+      "repository_url": "https://github.com/hanako168/hanakoTest",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanako190/Hanako190",
+      "repository_url": "https://github.com/Hanako190/Hanako190",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanako2106/hanako2106",
+      "repository_url": "https://github.com/hanako2106/hanako2106",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanako29322/Hanako29322",
+      "repository_url": "https://github.com/Hanako29322/Hanako29322",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanako3/Hanako3",
+      "repository_url": "https://github.com/Hanako3/Hanako3",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanako56/Hanako56",
+      "repository_url": "https://github.com/Hanako56/Hanako56",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanako616/Hanako616",
+      "repository_url": "https://github.com/Hanako616/Hanako616",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanako69/Hanako69",
+      "repository_url": "https://github.com/Hanako69/Hanako69",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanako820/hanako",
+      "repository_url": "https://github.com/hanako820/hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanako971/Hanako971",
+      "repository_url": "https://github.com/Hanako971/Hanako971",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanakoai001-png/hanako",
+      "repository_url": "https://github.com/hanakoai001-png/hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "HanakoAii/HanakoAii",
+      "repository_url": "https://github.com/HanakoAii/HanakoAii",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "HanakoAii/HanakoAii.github.io",
+      "repository_url": "https://github.com/HanakoAii/HanakoAii.github.io",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanakoairi/hanakoairi",
+      "repository_url": "https://github.com/hanakoairi/hanakoairi",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "HanakoBlossom/HanakoBlossom",
+      "repository_url": "https://github.com/HanakoBlossom/HanakoBlossom",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanakobunni4l1fe/hanakobunni4l1fe",
+      "repository_url": "https://github.com/hanakobunni4l1fe/hanakobunni4l1fe",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanakochann/hanako",
+      "repository_url": "https://github.com/Hanakochann/hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanakoco/Hanakoco",
+      "repository_url": "https://github.com/Hanakoco/Hanakoco",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanakofrossard/hanakofrossard",
+      "repository_url": "https://github.com/hanakofrossard/hanakofrossard",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanakogo/hanakoutilgo",
+      "repository_url": "https://github.com/hanakogo/hanakoutilgo",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanakohappy/hanakohappy",
+      "repository_url": "https://github.com/hanakohappy/hanakohappy",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanakoHHRP/hanakoHHRP.github.io",
+      "repository_url": "https://github.com/hanakoHHRP/hanakoHHRP.github.io",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanakohmura/hanakohmura",
+      "repository_url": "https://github.com/hanakohmura/hanakohmura",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "HanakoHung/HanakoHung",
+      "repository_url": "https://github.com/HanakoHung/HanakoHung",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "HanakoIwagasaki/HanakoIwagasaki",
+      "repository_url": "https://github.com/HanakoIwagasaki/HanakoIwagasaki",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanakok1214/Hanakok",
+      "repository_url": "https://github.com/Hanakok1214/Hanakok",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "HanakoKen/HanakoKen",
+      "repository_url": "https://github.com/HanakoKen/HanakoKen",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanakokn/hanakokn",
+      "repository_url": "https://github.com/hanakokn/hanakokn",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanakokoizumi/hanakokoizumi",
+      "repository_url": "https://github.com/hanakokoizumi/hanakokoizumi",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanakokun1/Hanakokun1",
+      "repository_url": "https://github.com/Hanakokun1/Hanakokun1",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "HanakoLabs/HanakoLabs",
+      "repository_url": "https://github.com/HanakoLabs/HanakoLabs",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanakolllgg/hanakolllgg",
+      "repository_url": "https://github.com/hanakolllgg/hanakolllgg",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanakomisa/hanakomisa.github.io",
+      "repository_url": "https://github.com/hanakomisa/hanakomisa.github.io",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanakonako42/hanakonako42",
+      "repository_url": "https://github.com/hanakonako42/hanakonako42",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanakoneesan/Hanakoneesan",
+      "repository_url": "https://github.com/Hanakoneesan/Hanakoneesan",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanakooky/Hanakooky",
+      "repository_url": "https://github.com/Hanakooky/Hanakooky",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "HanakoRico/HanakoRico.github.io",
+      "repository_url": "https://github.com/HanakoRico/HanakoRico.github.io",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanakorov/Hanakorov",
+      "repository_url": "https://github.com/Hanakorov/Hanakorov",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanakoSAMP/hanakoSAMP",
+      "repository_url": "https://github.com/hanakoSAMP/hanakoSAMP",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanakotobablog/hanakotobablog",
+      "repository_url": "https://github.com/hanakotobablog/hanakotobablog",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hanakoweb/hanako.tomita",
+      "repository_url": "https://github.com/hanakoweb/hanako.tomita",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "HanakoYS/HanakoYS",
+      "repository_url": "https://github.com/HanakoYS/HanakoYS",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "HarrySunV9x/hanakoi-jenkins",
+      "repository_url": "https://github.com/HarrySunV9x/hanakoi-jenkins",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "HarrySunV9x/hanakoiStewardHarmony",
+      "repository_url": "https://github.com/HarrySunV9x/hanakoiStewardHarmony",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
     },
     {
       "also_in_global": [],
@@ -294,6 +2541,50 @@
       "source": "discovered",
       "source_indicators": [
         "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "hayou2002/dsh-hana",
+      "repository_url": "https://github.com/hayou2002/dsh-hana",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "hayou2002/dsh-hana-cards",
+      "repository_url": "https://github.com/hayou2002/dsh-hana-cards",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "hayou2002/dsh-hana-media",
+      "repository_url": "https://github.com/hayou2002/dsh-hana-media",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "hayou2002/dsh-hana-ui",
+      "repository_url": "https://github.com/hayou2002/dsh-hana-ui",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
       ],
       "status": "blocked"
     },
@@ -387,8 +2678,188 @@
     },
     {
       "error": "No stable Release; source inspection only",
+      "repository": "hengshizhi/openhanako",
+      "repository_url": "https://github.com/hengshizhi/openhanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "henrykwokks/magpie",
+      "repository_url": "https://github.com/henrykwokks/magpie",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hevelinduarte002/Hanako",
+      "repository_url": "https://github.com/hevelinduarte002/Hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "HMWRaniki/TARO-HANAKO",
+      "repository_url": "https://github.com/HMWRaniki/TARO-HANAKO",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "honako08/HANAKO",
+      "repository_url": "https://github.com/honako08/HANAKO",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hsz1273327/hanako-bambu-printer-console",
+      "repository_url": "https://github.com/hsz1273327/hanako-bambu-printer-console",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hsz1273327/hanako-code-shiftboss",
+      "repository_url": "https://github.com/hsz1273327/hanako-code-shiftboss",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hsz1273327/hanako-image-trim",
+      "repository_url": "https://github.com/hsz1273327/hanako-image-trim",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hsz1273327/openkatsura",
+      "repository_url": "https://github.com/hsz1273327/openkatsura",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "huanyu16/agent-skills",
+      "repository_url": "https://github.com/huanyu16/agent-skills",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "huanyu16/bypass",
+      "repository_url": "https://github.com/huanyu16/bypass",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "huanyu16/hanako-web-access",
+      "repository_url": "https://github.com/huanyu16/hanako-web-access",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "huanyu16/openhanako-autotrader",
+      "repository_url": "https://github.com/huanyu16/openhanako-autotrader",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "huaqiang-huang/moonperch",
+      "repository_url": "https://github.com/huaqiang-huang/moonperch",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "huudanh1906/Hanakoishi",
+      "repository_url": "https://github.com/huudanh1906/Hanakoishi",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "huzhengcai471-crypto/dsh-workbuddy-connect-fork",
+      "repository_url": "https://github.com/huzhengcai471-crypto/dsh-workbuddy-connect-fork",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
       "repository": "hyjump/hanako-bilibili-intake",
       "repository_url": "https://github.com/hyjump/hanako-bilibili-intake",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hyjump/hanako-rss",
+      "repository_url": "https://github.com/hyjump/hanako-rss",
       "source": "discovered",
       "source_indicators": [
         "README.md",
@@ -408,12 +2879,244 @@
       "validated_entries": 0
     },
     {
+      "error": "No stable Release; source inspection only",
+      "repository": "iamhanaperez/Hanako",
+      "repository_url": "https://github.com/iamhanaperez/Hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "ieasir/Openpluto",
+      "repository_url": "https://github.com/ieasir/Openpluto",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "IIM-Coding-Digital-Innovation/design-patterns-HanakoMrzz",
+      "repository_url": "https://github.com/IIM-Coding-Digital-Innovation/design-patterns-HanakoMrzz",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "imsai-sh/awesome-deepseek-harness-plugins",
+      "repository_url": "https://github.com/imsai-sh/awesome-deepseek-harness-plugins",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "imShangLi/full-access-guardian",
+      "repository_url": "https://github.com/imShangLi/full-access-guardian",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "imShangLi/full-access-guardian-zcode",
+      "repository_url": "https://github.com/imShangLi/full-access-guardian-zcode",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "inao787/hanakocfg",
+      "repository_url": "https://github.com/inao787/hanakocfg",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "INKT-love/HanakoAI",
+      "repository_url": "https://github.com/INKT-love/HanakoAI",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "app"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "inscripoem/magpie-lite",
+      "repository_url": "https://github.com/inscripoem/magpie-lite",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "IridescentM/openhanako",
+      "repository_url": "https://github.com/IridescentM/openhanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "istoo/owl",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "izuku-mii/HanakoBotz",
+      "repository_url": "https://github.com/izuku-mii/HanakoBotz",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "jasonou903-hash/hana-skill-index",
+      "repository_url": "https://github.com/jasonou903-hash/hana-skill-index",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "ji-or-ji/desk-ink",
+      "repository_url": "https://github.com/ji-or-ji/desk-ink",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "ji-or-ji/hana-admin-shell",
+      "repository_url": "https://github.com/ji-or-ji/hana-admin-shell",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json"
+      ],
+      "status": "blocked"
+    },
+    {
       "also_in_global": [],
       "errors": [],
       "repository": "ji-or-ji/hanako-pc-status",
       "source": "discovered",
       "status": "published",
       "validated_entries": 1
+    },
+    {
+      "also_in_global": [],
+      "errors": [],
+      "repository": "ji-or-ji/hanako2dsh",
+      "source": "discovered",
+      "status": "published",
+      "validated_entries": 1
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "ji-or-ji/ji-or-ji-shop",
+      "repository_url": "https://github.com/ji-or-ji/ji-or-ji-shop",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "also_in_global": [],
+      "errors": [],
+      "repository": "ji-or-ji/open-hanako-flomo",
+      "source": "discovered",
+      "status": "published",
+      "validated_entries": 1
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "jianjungki/PengCodex",
+      "repository_url": "https://github.com/jianjungki/PengCodex",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "JieKiYu/HanakoPro",
+      "repository_url": "https://github.com/JieKiYu/HanakoPro",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "jieni-gaoshou/jiexiaoni",
+      "repository_url": "https://github.com/jieni-gaoshou/jiexiaoni",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "jingqiu2180/openshadow",
+      "repository_url": "https://github.com/jingqiu2180/openshadow",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "joaquimnet/hanako",
+      "repository_url": "https://github.com/joaquimnet/hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
     },
     {
       "also_in_global": [
@@ -436,12 +3139,262 @@
       "validated_entries": 0
     },
     {
+      "error": "No stable Release; source inspection only",
+      "repository": "JohnnyClaudeCh/openhanako-nas-connect",
+      "repository_url": "https://github.com/JohnnyClaudeCh/openhanako-nas-connect",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "JohnnyClaudeCh/openhanako-nas-deploy",
+      "repository_url": "https://github.com/JohnnyClaudeCh/openhanako-nas-deploy",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "josephtjoa4878/Hanakohanazawa",
+      "repository_url": "https://github.com/josephtjoa4878/Hanakohanazawa",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "joyven/taotu",
+      "repository_url": "https://github.com/joyven/taotu",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "JularDepick/Maix-Agent",
+      "repository_url": "https://github.com/JularDepick/Maix-Agent",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "jzboy/haoge-ai",
+      "repository_url": "https://github.com/jzboy/haoge-ai",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "kabutinhodubs/Hanako",
+      "repository_url": "https://github.com/kabutinhodubs/Hanako",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Kalamari2002/Hanako",
+      "repository_url": "https://github.com/Kalamari2002/Hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "kaprids/Elara",
+      "repository_url": "https://github.com/kaprids/Elara",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "KarynaSakura/Hanako",
+      "repository_url": "https://github.com/KarynaSakura/Hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "KavingaMediaUnit/hanakorean-",
+      "repository_url": "https://github.com/KavingaMediaUnit/hanakorean-",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "kennylo-can/firefly-wrap-tool",
+      "repository_url": "https://github.com/kennylo-can/firefly-wrap-tool",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "kentchuang/awesome-github-tools-ai",
+      "repository_url": "https://github.com/kentchuang/awesome-github-tools-ai",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "KentwareDemo/openhanako",
+      "repository_url": "https://github.com/KentwareDemo/openhanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
       "also_in_global": [],
       "errors": [],
       "repository": "KhalilYamber/dsh-envoy",
       "source": "discovered",
       "status": "published",
       "validated_entries": 1
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Khooidznhat/Hanakobot",
+      "repository_url": "https://github.com/Khooidznhat/Hanakobot",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "Unsafe ZIP path, symlink or encrypted member: 'novel-vault\\\\index.js'",
+      "repository": "Killin-7/novel-vault",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "kimmichh/hanakol",
+      "repository_url": "https://github.com/kimmichh/hanakol",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Kiranwin/hana-proactive",
+      "repository_url": "https://github.com/Kiranwin/hana-proactive",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "kostanjevechana-cell/hanakostanjevec",
+      "repository_url": "https://github.com/kostanjevechana-cell/hanakostanjevec",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "kostanjevechana-cell/hanakostanjevec1",
+      "repository_url": "https://github.com/kostanjevechana-cell/hanakostanjevec1",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Kosty374/hanako.jutsu",
+      "repository_url": "https://github.com/Kosty374/hanako.jutsu",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "KSKOOO/HanaIDE",
+      "repository_url": "https://github.com/KSKOOO/HanaIDE",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "kthvln/Hanako",
+      "repository_url": "https://github.com/kthvln/Hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "ktvankirk/hanakojan",
+      "repository_url": "https://github.com/ktvankirk/hanakojan",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "kunkun65721/Hanako",
+      "repository_url": "https://github.com/kunkun65721/Hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "latentide/latentide-desktop",
+      "repository_url": "https://github.com/latentide/latentide-desktop",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
     },
     {
       "error": "No stable Release; source inspection only",
@@ -454,8 +3407,391 @@
       "status": "blocked"
     },
     {
+      "error": "No stable Release; source inspection only",
+      "repository": "lechan775/cnki-vip-reader",
+      "repository_url": "https://github.com/lechan775/cnki-vip-reader",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "leiyuchun2008/magpie-desktop",
+      "repository_url": "https://github.com/leiyuchun2008/magpie-desktop",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Libai-88/-Couple",
+      "repository_url": "https://github.com/Libai-88/-Couple",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "lichangjiang932-ship-it/Gugo",
+      "repository_url": "https://github.com/lichangjiang932-ship-it/Gugo",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "lightconsen/kiwano",
+      "repository_url": "https://github.com/lightconsen/kiwano",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "app",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
       "error": "No root manifest.json; not a confirmed installable App ZIP",
       "repository": "liliMozi/OH-Plugins",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "liliMozi/openhanako",
+      "repository_url": "https://github.com/liliMozi/openhanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "also_in_global": [
+        "skill/pstack"
+      ],
+      "errors": [],
+      "repository": "liliMozi/pstack-hana",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "liliMozi/university-info-skill",
+      "repository_url": "https://github.com/liliMozi/university-info-skill",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "lin666hub/dsh-workbuddy-connect-fixed",
+      "repository_url": "https://github.com/lin666hub/dsh-workbuddy-connect-fixed",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Lingard106/SKILL-for-CQUer",
+      "repository_url": "https://github.com/Lingard106/SKILL-for-CQUer",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "LinnnnYue/dsh-card",
+      "repository_url": "https://github.com/LinnnnYue/dsh-card",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "LIU-31415/hana-research",
+      "repository_url": "https://github.com/LIU-31415/hana-research",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "liuGuanYi-hub/dsh-workbuddyConnect",
+      "repository_url": "https://github.com/liuGuanYi-hub/dsh-workbuddyConnect",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "liupanaibiyao-maker/magpie",
+      "repository_url": "https://github.com/liupanaibiyao-maker/magpie",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "liuzq1103/ScriptableTokenWidgets",
+      "repository_url": "https://github.com/liuzq1103/ScriptableTokenWidgets",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "LJY-YL/dsh-workbuddy-connect",
+      "repository_url": "https://github.com/LJY-YL/dsh-workbuddy-connect",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "LK-BLOG/LK-BLOG",
+      "repository_url": "https://github.com/LK-BLOG/LK-BLOG",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "longge1213812138/dsh-workbuddy-connect",
+      "repository_url": "https://github.com/longge1213812138/dsh-workbuddy-connect",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "longhz/minimax-mcp",
+      "repository_url": "https://github.com/longhz/minimax-mcp",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "longtinchan51-ai/hanako",
+      "repository_url": "https://github.com/longtinchan51-ai/hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "lorryjovens-hub/hanako-agent-LAAP",
+      "repository_url": "https://github.com/lorryjovens-hub/hanako-agent-LAAP",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Losii-L/SoulCraft",
+      "repository_url": "https://github.com/Losii-L/SoulCraft",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "LOVEYUE40/DeepseekHarness-Desktop",
+      "repository_url": "https://github.com/LOVEYUE40/DeepseekHarness-Desktop",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "ltfourrier/hanako",
+      "repository_url": "https://github.com/ltfourrier/hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "LuluaneS/native-windows-codex-claude-keepalive",
+      "repository_url": "https://github.com/LuluaneS/native-windows-codex-claude-keepalive",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "luqmansen/Hanako",
+      "repository_url": "https://github.com/luqmansen/Hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "LynnMerkyor/Lynn",
+      "repository_url": "https://github.com/LynnMerkyor/Lynn",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "MadiGaming/hanakotranscripts",
+      "repository_url": "https://github.com/MadiGaming/hanakotranscripts",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "Magnemomet/Hana-Poworkbench",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "maheshre/hanakonda",
+      "repository_url": "https://github.com/maheshre/hanakonda",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Marketopiateam/Hanakol",
+      "repository_url": "https://github.com/Marketopiateam/Hanakol",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "masatoru/Hanako",
+      "repository_url": "https://github.com/masatoru/Hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Mayonier/HanakolEh2",
+      "repository_url": "https://github.com/Mayonier/HanakolEh2",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "MDx-MoJe/hana-usage-dashboard",
+      "repository_url": "https://github.com/MDx-MoJe/hana-usage-dashboard",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "megalovaniawj/hanakotoba",
+      "repository_url": "https://github.com/megalovaniawj/hanakotoba",
+      "source": "discovered",
+      "source_indicators": [
+        "manifest.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "mengtian999/bitjarvis",
+      "repository_url": "https://github.com/mengtian999/bitjarvis",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "mensetsu0101/hanako",
+      "repository_url": "https://github.com/mensetsu0101/hanako",
       "source": "discovered",
       "status": "blocked"
     },
@@ -470,6 +3806,28 @@
       "status": "blocked"
     },
     {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "MerkyorLynn/Lynn",
+      "repository_url": "https://github.com/MerkyorLynn/Lynn",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "also_in_global": [
+        "app/hana-broke"
+      ],
+      "errors": [],
+      "repository": "miaoyongxu/hana-broke",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
+    },
+    {
       "error": "Legacy manifest v1; v2 market compatibility not established",
       "manifest_id": "hana-magpie",
       "manifest_name": "Hana Magpie",
@@ -481,10 +3839,57 @@
       "status": "blocked"
     },
     {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "Miruko2/hanakos-android",
+      "repository_url": "https://github.com/Miruko2/hanakos-android",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "Mo1ssanite/video-digest",
+      "repository_url": "https://github.com/Mo1ssanite/video-digest",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "moononnn/DeepSeek-Harness-Hanako-Memory",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "also_in_global": [
+        "app/shuo-fangyan"
+      ],
+      "errors": [],
+      "repository": "moononnn/Hana-Agent-shuofangyan",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
+    },
+    {
       "error": "No root manifest.json; not a confirmed installable App ZIP",
       "repository": "moononnn/hanabrew",
       "source": "discovered",
       "status": "blocked"
+    },
+    {
+      "also_in_global": [
+        "skill/hana-draft-image-zoom"
+      ],
+      "errors": [],
+      "repository": "moononnn/hanako--chakantupian",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
     },
     {
       "error": "Legacy manifest v1; v2 market compatibility not established",
@@ -496,6 +3901,16 @@
       "repository": "moononnn/hanako-biaoqingbao",
       "source": "discovered",
       "status": "blocked"
+    },
+    {
+      "also_in_global": [
+        "app/biaoqingbao-app"
+      ],
+      "errors": [],
+      "repository": "moononnn/hanako-biaoqingbao-app",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
     },
     {
       "also_in_global": [
@@ -536,9 +3951,40 @@
       "status": "blocked"
     },
     {
+      "also_in_global": [
+        "app/shiguangji-app"
+      ],
+      "errors": [],
+      "repository": "moononnn/hanako-shiguangji-app",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
+    },
+    {
       "error": "Unsafe ZIP path, symlink or encrypted member: 'lib\\\\abnormal-copy.js'",
       "repository": "moononnn/Hanako-tigexing",
       "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "also_in_global": [
+        "app/tigexing-app"
+      ],
+      "errors": [],
+      "repository": "moononnn/hanako-tigexing-app",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "moononnn/pingpingli",
+      "repository_url": "https://github.com/moononnn/pingpingli",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
       "status": "blocked"
     },
     {
@@ -553,6 +3999,16 @@
       "status": "blocked"
     },
     {
+      "also_in_global": [
+        "app/xianhuaniang"
+      ],
+      "errors": [],
+      "repository": "moononnn/xianhuaniang",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
+    },
+    {
       "error": "Unsafe ZIP path, symlink or encrypted member: 'python\\\\app-icon.png'",
       "repository": "moononnn/xieyihui",
       "source": "discovered",
@@ -565,9 +4021,188 @@
       "status": "blocked"
     },
     {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "Moqim-Flourite/openhanako_to_myubuntu",
+      "repository_url": "https://github.com/Moqim-Flourite/openhanako_to_myubuntu",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Mxvieee/hanako",
+      "repository_url": "https://github.com/Mxvieee/hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "mxyhi/token_proxy",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "myOpenSource12/hanakoFirstWorking",
+      "repository_url": "https://github.com/myOpenSource12/hanakoFirstWorking",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Mypenfly/hana-theme-for-dsh",
+      "repository_url": "https://github.com/Mypenfly/hana-theme-for-dsh",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Nagoru24/Hanako",
+      "repository_url": "https://github.com/Nagoru24/Hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Nakmura0121/TAROtoHANAKO",
+      "repository_url": "https://github.com/Nakmura0121/TAROtoHANAKO",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "NAMEWTA/learning-open-code",
+      "repository_url": "https://github.com/NAMEWTA/learning-open-code",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "Unsafe ZIP path, symlink or encrypted member: 'mcp\\\\remote\\\\artifact-core.mjs'",
+      "repository": "ndshuge/micehole",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "NewGoodVV110/yijie-ai",
+      "repository_url": "https://github.com/NewGoodVV110/yijie-ai",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "nico-zhuang/idea-to-evidence",
+      "repository_url": "https://github.com/nico-zhuang/idea-to-evidence",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Nico0713520/dsh-research",
+      "repository_url": "https://github.com/Nico0713520/dsh-research",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Nico0713520/universal-computer-use",
+      "repository_url": "https://github.com/Nico0713520/universal-computer-use",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "NikAlex09/HanakoList",
+      "repository_url": "https://github.com/NikAlex09/HanakoList",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "nl-hanako/hanako",
+      "repository_url": "https://github.com/nl-hanako/hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "nonniya/hanakotoba",
+      "repository_url": "https://github.com/nonniya/hanakotoba",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Nshikawakazuki/HANAKO",
+      "repository_url": "https://github.com/Nshikawakazuki/HANAKO",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "numberri/hanakobot",
+      "repository_url": "https://github.com/numberri/hanakobot",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
       "error": "No stable Release; source inspection only",
       "repository": "Nyasers/GitHana",
       "repository_url": "https://github.com/Nyasers/GitHana",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Nyasers/github-hanako",
+      "repository_url": "https://github.com/Nyasers/github-hanako",
       "source": "discovered",
       "source_indicators": [
         "README.md",
@@ -610,6 +4245,16 @@
       "status": "blocked"
     },
     {
+      "also_in_global": [
+        "app/oh-releases"
+      ],
+      "errors": [],
+      "repository": "Nyasers/oh-releases",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
+    },
+    {
       "error": "Legacy manifest v1; v2 market compatibility not established",
       "manifest_id": "rules-injector",
       "manifest_name": "规则注入器",
@@ -618,6 +4263,89 @@
       "release_url": "https://github.com/Nyasers/rules-injector/releases/download/v0.9.4/rules-injector-0.9.4.zip",
       "repository": "Nyasers/rules-injector",
       "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Nyasers/toys",
+      "repository_url": "https://github.com/Nyasers/toys",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "okieri-m/hanako",
+      "repository_url": "https://github.com/okieri-m/hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "omae11/hanako-skills",
+      "repository_url": "https://github.com/omae11/hanako-skills",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "onceblue59/Hana-Tavern",
+      "repository_url": "https://github.com/onceblue59/Hana-Tavern",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "oo0speed0oo/Hanako",
+      "repository_url": "https://github.com/oo0speed0oo/Hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "openbenpayai/magpie-plus",
+      "repository_url": "https://github.com/openbenpayai/magpie-plus",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "openhanako-labs/.github",
+      "repository_url": "https://github.com/openhanako-labs/.github",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "openhanako-labs/oc-pet",
+      "repository_url": "https://github.com/openhanako-labs/oc-pet",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
       "status": "blocked"
     },
     {
@@ -662,6 +4390,32 @@
       "validated_entries": 0
     },
     {
+      "error": "No stable Release; source inspection only",
+      "repository": "openhanako-labs/openhanako-handwriting",
+      "repository_url": "https://github.com/openhanako-labs/openhanako-handwriting",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md",
+        "manifest.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "openhanako-labs/openhanako-legado",
+      "repository_url": "https://github.com/openhanako-labs/openhanako-legado",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md",
+        "manifest.json",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
       "also_in_global": [
         "app/hanako-mail"
       ],
@@ -670,6 +4424,19 @@
       "source": "discovered",
       "status": "official_only",
       "validated_entries": 0
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "openhanako-labs/openhanako-moshu",
+      "repository_url": "https://github.com/openhanako-labs/openhanako-moshu",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md",
+        "manifest.json",
+        "package.json"
+      ],
+      "status": "blocked"
     },
     {
       "also_in_global": [
@@ -703,6 +4470,103 @@
     },
     {
       "error": "No stable Release; source inspection only",
+      "repository": "openhanako-labs/openhanako-time-tracker",
+      "repository_url": "https://github.com/openhanako-labs/openhanako-time-tracker",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md",
+        "manifest.json",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "OrlandoZh/HanacoPlugin",
+      "repository_url": "https://github.com/OrlandoZh/HanacoPlugin",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "OTalDoObama/HanakoBot",
+      "repository_url": "https://github.com/OTalDoObama/HanakoBot",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Peipeich/Hanakotoba",
+      "repository_url": "https://github.com/Peipeich/Hanakotoba",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "penniey/Hanakotoba",
+      "repository_url": "https://github.com/penniey/Hanakotoba",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Peppermeow29/Hanako-BMB-Agent",
+      "repository_url": "https://github.com/Peppermeow29/Hanako-BMB-Agent",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "perinchiang/all-in-one-llm-wiki",
+      "repository_url": "https://github.com/perinchiang/all-in-one-llm-wiki",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "PerpperQAQ/video-transcript",
+      "repository_url": "https://github.com/PerpperQAQ/video-transcript",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "peter00101/canopy-community",
+      "repository_url": "https://github.com/peter00101/canopy-community",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
       "repository": "phantomglowmoonlight-lang/taskloop",
       "repository_url": "https://github.com/phantomglowmoonlight-lang/taskloop",
       "source": "discovered",
@@ -711,6 +4575,92 @@
         "manifest.json",
         "package.json"
       ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Philosoph228/hanako",
+      "repository_url": "https://github.com/Philosoph228/hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "PipyNFT/Hanako",
+      "repository_url": "https://github.com/PipyNFT/Hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "pisxmelogxgg/hanakokun___tag",
+      "repository_url": "https://github.com/pisxmelogxgg/hanakokun___tag",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "plfccc/nikou-magpie",
+      "repository_url": "https://github.com/plfccc/nikou-magpie",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "pomansoftware/Hanako",
+      "repository_url": "https://github.com/pomansoftware/Hanako",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "pomansoftware/HanakoSource",
+      "repository_url": "https://github.com/pomansoftware/HanakoSource",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Prcentos/article",
+      "repository_url": "https://github.com/Prcentos/article",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "purp1e-bk/resume-builder",
+      "repository_url": "https://github.com/purp1e-bk/resume-builder",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "qfilianp/hanako",
+      "repository_url": "https://github.com/qfilianp/hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "QianLongGit/magpie",
+      "source": "discovered",
       "status": "blocked"
     },
     {
@@ -725,12 +4675,348 @@
       "status": "blocked"
     },
     {
+      "error": "No stable Release; source inspection only",
+      "repository": "qianyumeng0228/dsh-model-full",
+      "repository_url": "https://github.com/qianyumeng0228/dsh-model-full",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "qingmowq/dsh-dan-browser",
+      "repository_url": "https://github.com/qingmowq/dsh-dan-browser",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "QirangMilco/Crai",
+      "repository_url": "https://github.com/QirangMilco/Crai",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "also_in_global": [
+        "app/local-vector-memory"
+      ],
+      "errors": [],
+      "repository": "Raizombie/local-vector-memory",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "randomartlab/cnki-deepsearch",
+      "repository_url": "https://github.com/randomartlab/cnki-deepsearch",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "reason-machines/trending-skills",
+      "repository_url": "https://github.com/reason-machines/trending-skills",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "ReemRashwan/mentorship_hanakoleh",
+      "repository_url": "https://github.com/ReemRashwan/mentorship_hanakoleh",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "rehua7686/magpie",
+      "repository_url": "https://github.com/rehua7686/magpie",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "reo-agi/esp32-s3-usb-mic",
+      "repository_url": "https://github.com/reo-agi/esp32-s3-usb-mic",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "RmagSky/magpie",
+      "repository_url": "https://github.com/RmagSky/magpie",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "RobertoHortaFilho/Jibaku-Shounen-Hanako-kun-Hanako",
+      "repository_url": "https://github.com/RobertoHortaFilho/Jibaku-Shounen-Hanako-kun-Hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "roiding/Pica",
+      "repository_url": "https://github.com/roiding/Pica",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Sabry50/Hanakol2ah",
+      "repository_url": "https://github.com/Sabry50/Hanakol2ah",
+      "source": "discovered",
+      "source_indicators": [
+        "app"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "SakuraSoul-Leaf/TernaryBonsai-KVMem-ROCm",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "samsatop654-wq/Hanakomq",
+      "repository_url": "https://github.com/samsatop654-wq/Hanakomq",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "sansirou/hanako",
+      "repository_url": "https://github.com/sansirou/hanako",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "SatoriAx/HanaMobile",
+      "repository_url": "https://github.com/SatoriAx/HanaMobile",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "app",
+        "package.json",
+        "plugins",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "scanfcccc/bridge-scheduler",
+      "repository_url": "https://github.com/scanfcccc/bridge-scheduler",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "scanfcccc/searxng-search",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "SculptureTime/GithubActionsManager",
+      "repository_url": "https://github.com/SculptureTime/GithubActionsManager",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "SculptureTime/hana-community-market",
+      "repository_url": "https://github.com/SculptureTime/hana-community-market",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "SculptureTime/HanakoSync",
+      "repository_url": "https://github.com/SculptureTime/HanakoSync",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "self-code-j/openhanako-cosyvoice-qq-assistant",
+      "repository_url": "https://github.com/self-code-j/openhanako-cosyvoice-qq-assistant",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "senlib/looply",
+      "repository_url": "https://github.com/senlib/looply",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "senlib/qqmusic-unlocker",
+      "repository_url": "https://github.com/senlib/qqmusic-unlocker",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "also_in_global": [
+        "app/hana-powercontext"
+      ],
+      "errors": [],
+      "repository": "SeptTpes/hana-powercontext",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
+    },
+    {
+      "error": "Legacy manifest v1; v2 market compatibility not established",
+      "manifest_id": "desktop-orchestrator",
+      "manifest_name": "Desktop Orchestrator",
+      "manifest_release_version": "0.3.3",
+      "manifest_version": 1,
+      "release_url": "https://github.com/shenmingganlin/hana-desktop-orchestrator/releases/download/v0.3.3/desktop-orchestrator-0.3.3.zip",
+      "repository": "shenmingganlin/hana-desktop-orchestrator",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "also_in_global": [
+        "app/sp-tasks"
+      ],
+      "errors": [],
+      "repository": "shenmingganlin/hana-sp-tasks",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
+    },
+    {
       "also_in_global": [],
       "errors": [],
       "repository": "shenmingganlin/image-url-fix",
       "source": "discovered",
       "status": "published",
       "validated_entries": 1
+    },
+    {
+      "also_in_global": [
+        "app/notification-hub"
+      ],
+      "errors": [],
+      "repository": "shenmingganlin/notification-hub",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "shenmingganlin/notification-hub-vnext",
+      "repository_url": "https://github.com/shenmingganlin/notification-hub-vnext",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "shiro123444/deepwork2api",
+      "repository_url": "https://github.com/shiro123444/deepwork2api",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "shota-mk/hanakotoba-garden",
+      "repository_url": "https://github.com/shota-mk/hanakotoba-garden",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "shotgunck/hanako",
+      "repository_url": "https://github.com/shotgunck/hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
     },
     {
       "error": "Legacy manifest v1; v2 market compatibility not established",
@@ -741,6 +5027,115 @@
       "release_url": "https://github.com/Shunjun/hanako-plugin-code-agent/releases/download/v0.1.13/hanako-plugin-code-agent-v0.1.13.zip",
       "repository": "Shunjun/hanako-plugin-code-agent",
       "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "simlerick/dsh-hanako-memory",
+      "repository_url": "https://github.com/simlerick/dsh-hanako-memory",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Sizcocompany/Hanakol-2ah-1",
+      "repository_url": "https://github.com/Sizcocompany/Hanakol-2ah-1",
+      "source": "discovered",
+      "source_indicators": [
+        "app"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "SPOWERLUCK/hanako-",
+      "repository_url": "https://github.com/SPOWERLUCK/hanako-",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "also_in_global": [
+        "app/kc-system"
+      ],
+      "errors": [],
+      "repository": "SUDA133/hana-kc-system",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "SumDeluxe/HanakoBot-WhatsApp",
+      "repository_url": "https://github.com/SumDeluxe/HanakoBot-WhatsApp",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "sunagou-tech/hanakoi",
+      "repository_url": "https://github.com/sunagou-tech/hanakoi",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "SuYouRyo/dsh-workbuddy-connect",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "svier0/hanako-gitcoauthor",
+      "repository_url": "https://github.com/svier0/hanako-gitcoauthor",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "synopackageland/syno-pkg-magpie",
+      "repository_url": "https://github.com/synopackageland/syno-pkg-magpie",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "taigumimiss/Hanako",
+      "repository_url": "https://github.com/taigumimiss/Hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "taizheer002/PromptShelf-on-Hanako",
+      "repository_url": "https://github.com/taizheer002/PromptShelf-on-Hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json",
+        "package.json"
+      ],
       "status": "blocked"
     },
     {
@@ -756,12 +5151,72 @@
       "status": "blocked"
     },
     {
+      "error": "Legacy manifest v1; v2 market compatibility not established",
+      "manifest_id": "hana-dsh-adapter",
+      "manifest_name": "DSH Adapter for Hana",
+      "manifest_release_version": "0.4.0",
+      "manifest_version": 1,
+      "release_url": "https://github.com/tareusgf-jpg/hanako-dsh-adapter/releases/download/v0.4.0/hana-dsh-adapter-v0.4.0.zip",
+      "repository": "tareusgf-jpg/hanako-dsh-adapter",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Tat-Akat-153/factorio-ai-builder",
+      "repository_url": "https://github.com/Tat-Akat-153/factorio-ai-builder",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "TaugXn/CommandLens",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "TheEarlyWinter/chemeng-literature-search",
+      "repository_url": "https://github.com/TheEarlyWinter/chemeng-literature-search",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
       "also_in_global": [],
       "errors": [],
       "repository": "TheEarlyWinter/fork-chat",
       "source": "discovered",
       "status": "published",
       "validated_entries": 1
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "TheEarlyWinter/hana-computer-use-linux-guide",
+      "repository_url": "https://github.com/TheEarlyWinter/hana-computer-use-linux-guide",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "TheEarlyWinter/hana-mobile-client",
+      "repository_url": "https://github.com/TheEarlyWinter/hana-mobile-client",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
     },
     {
       "error": "Legacy manifest v1; v2 market compatibility not established",
@@ -772,6 +5227,33 @@
       "release_url": "https://github.com/TheEarlyWinter/hana-paper-reader/releases/download/v0.9.0/hana-paper-reader-0.9.0.zip",
       "repository": "TheEarlyWinter/hana-paper-reader",
       "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "TheEarlyWinter/origin-mcp-transfer-kit",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "TheEarlyWinter/summary",
+      "repository_url": "https://github.com/TheEarlyWinter/summary",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "TheEarlyWinter/TheEarlyWinter",
+      "repository_url": "https://github.com/TheEarlyWinter/TheEarlyWinter",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
       "status": "blocked"
     },
     {
@@ -794,6 +5276,36 @@
       "status": "blocked"
     },
     {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "TheEarlyWinter/vps-monitor",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "TheEarlyWinter/word-preview",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "theinfinitydev/infinity-toolbox",
+      "repository_url": "https://github.com/theinfinitydev/infinity-toolbox",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "themfuck/hanako",
+      "repository_url": "https://github.com/themfuck/hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
       "error": "No stable Release; source inspection only",
       "repository": "tiancuocuo/hanaagent-ssh-remote",
       "repository_url": "https://github.com/tiancuocuo/hanaagent-ssh-remote",
@@ -802,6 +5314,383 @@
         "README.md",
         "manifest.json",
         "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "tmysit47-blip/hanako",
+      "repository_url": "https://github.com/tmysit47-blip/hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "tmysit47-blip/hanako1",
+      "repository_url": "https://github.com/tmysit47-blip/hanako1",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "tmysit47-blip/hanako2",
+      "repository_url": "https://github.com/tmysit47-blip/hanako2",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "tom2rd/hanakotech",
+      "repository_url": "https://github.com/tom2rd/hanakotech",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "also_in_global": [
+        "app/hana-remote-access"
+      ],
+      "errors": [],
+      "repository": "TomDarkWay/hana-remote-access",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "totallytomato29/hanako",
+      "repository_url": "https://github.com/totallytomato29/hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "toZyn/HanakoBot-MD",
+      "repository_url": "https://github.com/toZyn/HanakoBot-MD",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "toZyn/HanakoMD",
+      "repository_url": "https://github.com/toZyn/HanakoMD",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Tsungloong/LearnOS",
+      "repository_url": "https://github.com/Tsungloong/LearnOS",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Tsungloong/myhanako",
+      "repository_url": "https://github.com/Tsungloong/myhanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "tuziapi/tuzi-magpie",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "twataru0129-dot/hanakotoba",
+      "repository_url": "https://github.com/twataru0129-dot/hanakotoba",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Tylar1108/Hanako",
+      "repository_url": "https://github.com/Tylar1108/Hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "unasuke/hanako",
+      "repository_url": "https://github.com/unasuke/hanako",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "Legacy manifest v1; v2 market compatibility not established",
+      "manifest_id": "hana-adaptive-team",
+      "manifest_name": "自适应开发团队",
+      "manifest_release_version": "0.3.2",
+      "manifest_version": 1,
+      "release_url": "https://github.com/v20227/hana-adaptive-team/releases/download/hana-adaptive-team-v0.3.2/hana-adaptive-team.zip",
+      "repository": "v20227/hana-adaptive-team",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "VickySakura/HanakoSakura.github.io",
+      "repository_url": "https://github.com/VickySakura/HanakoSakura.github.io",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "Vijay8376/Hanakoloid",
+      "repository_url": "https://github.com/Vijay8376/Hanakoloid",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "vincentkoc/tokenjuice",
+      "repository_url": "https://github.com/vincentkoc/tokenjuice",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "VkRainB/github-star-lists",
+      "repository_url": "https://github.com/VkRainB/github-star-lists",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "VoxNut/HanaKotoba",
+      "repository_url": "https://github.com/VoxNut/HanaKotoba",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "wahyusugiharto/Hanako",
+      "repository_url": "https://github.com/wahyusugiharto/Hanako",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "wangliang765/magpie",
+      "repository_url": "https://github.com/wangliang765/magpie",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "WangRongsheng/awesome-LLM-resources",
+      "repository_url": "https://github.com/WangRongsheng/awesome-LLM-resources",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "warm3snow/magpie",
+      "repository_url": "https://github.com/warm3snow/magpie",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "web-logs2/HanakoSakura",
+      "repository_url": "https://github.com/web-logs2/HanakoSakura",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Wellux/awesome-agent-os",
+      "repository_url": "https://github.com/Wellux/awesome-agent-os",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "WhisprWhispr/hanako",
+      "repository_url": "https://github.com/WhisprWhispr/hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "wibushin858/hanako",
+      "repository_url": "https://github.com/wibushin858/hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "Wiedonttalk/dsh-hana-appearance",
+      "repository_url": "https://github.com/Wiedonttalk/dsh-hana-appearance",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "WingDr/openclaw-hanako-panel",
+      "repository_url": "https://github.com/WingDr/openclaw-hanako-panel",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "wise122/hanako",
+      "repository_url": "https://github.com/wise122/hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "manifest.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "wlop10124/Personal-Engineering-System",
+      "repository_url": "https://github.com/wlop10124/Personal-Engineering-System",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "wsl189/openhanako-claude",
+      "repository_url": "https://github.com/wsl189/openhanako-claude",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "Unsafe ZIP path, symlink or encrypted member: 'assets\\\\deepseek-usage-monitor.css'",
+      "repository": "wszbdy/hana-baoku",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "wustar1109/Friday",
+      "repository_url": "https://github.com/wustar1109/Friday",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "wustar1109/Nayako-Image-Studio-",
+      "repository_url": "https://github.com/wustar1109/Nayako-Image-Studio-",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "wustar1109/openhanako-0.237.19-wutest",
+      "repository_url": "https://github.com/wustar1109/openhanako-0.237.19-wutest",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "wuxiy/magpie",
+      "repository_url": "https://github.com/wuxiy/magpie",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
       ],
       "status": "blocked"
     },
@@ -818,9 +5707,173 @@
     },
     {
       "error": "No stable Release; source inspection only",
+      "repository": "XcellM/HanakoAllison",
+      "repository_url": "https://github.com/XcellM/HanakoAllison",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Xin-zimu/dsh-workbuddy-connect-fixed",
+      "repository_url": "https://github.com/Xin-zimu/dsh-workbuddy-connect-fixed",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "xinjiprincess/1token-magpie",
+      "repository_url": "https://github.com/xinjiprincess/1token-magpie",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "Legacy manifest v1; v2 market compatibility not established",
+      "manifest_id": null,
+      "manifest_name": null,
+      "manifest_release_version": "0.1.5279-next.99",
+      "manifest_version": 1,
+      "release_url": "https://github.com/xue-ding-e/Magpie-Next/releases/download/next-358c25a6cf7d/Magpie-Next-358c25a6cf7d-Windows-x64.zip",
+      "repository": "xue-ding-e/Magpie-Next",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "xugaoyang01/hanako",
+      "repository_url": "https://github.com/xugaoyang01/hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "xunshenwu-eng/knowledge-handbook",
+      "repository_url": "https://github.com/xunshenwu-eng/knowledge-handbook",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "Legacy manifest v1; v2 market compatibility not established",
+      "manifest_id": "token-dashboard",
+      "manifest_name": "Token 仪表盘",
+      "manifest_release_version": "1.0.1",
+      "manifest_version": 1,
+      "release_url": "https://github.com/XUX-XUX/token-dashboard/releases/download/v1.0.1/token-dashboard-v1.0.1.zip",
+      "repository": "XUX-XUX/token-dashboard",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Xwilarg/Hanako",
+      "repository_url": "https://github.com/Xwilarg/Hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "xxcxcc/Sinowork",
+      "repository_url": "https://github.com/xxcxcc/Sinowork",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
       "repository": "xxisme/hana-weread",
       "repository_url": "https://github.com/xxisme/hana-weread",
       "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "xxxhh336/dream-work-theme",
+      "repository_url": "https://github.com/xxxhh336/dream-work-theme",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "xz1154992799/Agency-Agents-hana",
+      "repository_url": "https://github.com/xz1154992799/Agency-Agents-hana",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "XZJ-top/zotero-obsidian-paper-workflow",
+      "repository_url": "https://github.com/XZJ-top/zotero-obsidian-paper-workflow",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "yashirone/hanako",
+      "repository_url": "https://github.com/yashirone/hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "yetone/magpie",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "YiShu5/YiShu",
+      "repository_url": "https://github.com/YiShu5/YiShu",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "yjh051108/yuedu",
+      "repository_url": "https://github.com/yjh051108/yuedu",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "manifest.json"
+      ],
       "status": "blocked"
     },
     {
@@ -836,11 +5889,31 @@
       "status": "blocked"
     },
     {
+      "error": "No stable Release; source inspection only",
+      "repository": "Youssef0Eldeeb/Hanakol-Aah",
+      "repository_url": "https://github.com/Youssef0Eldeeb/Hanakol-Aah",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
       "also_in_global": [
         "app/answer-choice"
       ],
       "errors": [],
       "repository": "youyongdemao/HanaAgent-answer-choice",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
+    },
+    {
+      "also_in_global": [
+        "skill/video-summarizer"
+      ],
+      "errors": [],
+      "repository": "youyongdemao/video-summarizer",
       "source": "discovered",
       "status": "official_only",
       "validated_entries": 0
@@ -865,6 +5938,174 @@
         "README.md",
         "manifest.json"
       ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "yweilai77-dev/Glosser",
+      "repository_url": "https://github.com/yweilai77-dev/Glosser",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "yweilai77-dev/rp1-rocket-designer",
+      "repository_url": "https://github.com/yweilai77-dev/rp1-rocket-designer",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "zazzzzzzz/Dream-Work-Theme",
+      "repository_url": "https://github.com/zazzzzzzz/Dream-Work-Theme",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "zeenhamdan123/Hanakoo",
+      "repository_url": "https://github.com/zeenhamdan123/Hanakoo",
+      "source": "discovered",
+      "source_indicators": [
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "zengyi-thinking/Lumora",
+      "repository_url": "https://github.com/zengyi-thinking/Lumora",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "Unsafe ZIP path, symlink or encrypted member: 'hank-knowledge\\\\index.js'",
+      "repository": "zhang8019/hank-knowledge",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "also_in_global": [],
+      "errors": [],
+      "repository": "zhigong0506/hana-desktop-companion",
+      "source": "discovered",
+      "status": "published",
+      "validated_entries": 1
+    },
+    {
+      "error": "Unsafe ZIP path, symlink or encrypted member: 'helpers\\\\native\\\\hana-window-capture-helper.deps.json'",
+      "repository": "zhigong0506/hana-window-capture",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Zhiyuan-Fan/Awesome-DeepSeek-Harness-Plugins",
+      "repository_url": "https://github.com/Zhiyuan-Fan/Awesome-DeepSeek-Harness-Plugins",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "zhsama/magpie-build",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "ZS520L/HanakoPro",
+      "repository_url": "https://github.com/ZS520L/HanakoPro",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "zwh9029/VTuberSoulExtractor",
+      "repository_url": "https://github.com/zwh9029/VTuberSoulExtractor",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "ZXcharT/onechartlab-skills",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "ZXcharT/onechartlab-slides",
+      "repository_url": "https://github.com/ZXcharT/onechartlab-slides",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "zxdwhda/hanaagent",
+      "repository_url": "https://github.com/zxdwhda/hanaagent",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "zxly1351633409-crypto/shiyuan-core",
+      "repository_url": "https://github.com/zxly1351633409-crypto/shiyuan-core",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "app"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "zyf2007/HanakoAI",
+      "repository_url": "https://github.com/zyf2007/HanakoAI",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "app"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "ZYY0234/xiaolemi-hana-plugin",
+      "source": "discovered",
       "status": "blocked"
     }
   ],
