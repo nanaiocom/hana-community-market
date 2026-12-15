@@ -320,6 +320,9 @@
     "Nagoru24/Hanako",
     "Nakmura0121/TAROtoHANAKO",
     "NAMEWTA/learning-open-code",
+    "nanaiocom/GithubActionsManager",
+    "nanaiocom/hana-community-market",
+    "nanaiocom/HanakoSync",
     "ndshuge/micehole",
     "NewGoodVV110/yijie-ai",
     "nico-zhuang/idea-to-evidence",
@@ -386,9 +389,6 @@
     "SatoriAx/HanaMobile",
     "scanfcccc/bridge-scheduler",
     "scanfcccc/searxng-search",
-    "SculptureTime/GithubActionsManager",
-    "SculptureTime/hana-community-market",
-    "SculptureTime/HanakoSync",
     "self-code-j/openhanako-cosyvoice-qq-assistant",
     "senlib/looply",
     "senlib/qqmusic-unlocker",
@@ -4865,8 +4865,8 @@
     },
     {
       "error": "No stable Release; source inspection only",
-      "repository": "SculptureTime/GithubActionsManager",
-      "repository_url": "https://github.com/SculptureTime/GithubActionsManager",
+      "repository": "nanaiocom/GithubActionsManager",
+      "repository_url": "https://github.com/nanaiocom/GithubActionsManager",
       "source": "discovered",
       "source_indicators": [
         "README.md",
@@ -4876,8 +4876,8 @@
     },
     {
       "error": "No stable Release; source inspection only",
-      "repository": "SculptureTime/hana-community-market",
-      "repository_url": "https://github.com/SculptureTime/hana-community-market",
+      "repository": "nanaiocom/hana-community-market",
+      "repository_url": "https://github.com/nanaiocom/hana-community-market",
       "source": "discovered",
       "source_indicators": [
         "README.md"
@@ -4886,8 +4886,8 @@
     },
     {
       "error": "No stable Release; source inspection only",
-      "repository": "SculptureTime/HanakoSync",
-      "repository_url": "https://github.com/SculptureTime/HanakoSync",
+      "repository": "nanaiocom/HanakoSync",
+      "repository_url": "https://github.com/nanaiocom/HanakoSync",
       "source": "discovered",
       "source_indicators": [
         "README.md",

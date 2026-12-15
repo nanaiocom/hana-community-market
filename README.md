@@ -1,7 +1,7 @@
 # Hana Community Market
 
 非官方个人维护的 HanaAgent v2 社区扩展索引。每天 UTC 02:17 自动更新，亦可手动运行 Actions。客户端添加：
-https://raw.githubusercontent.com/SculptureTime/hana-community-market/main/index.v2.json
+https://raw.githubusercontent.com/nanaiocom/hana-community-market/main/index.v2.json
 
 自动发现 GitHub 的 hana-app、oh-apps、oh-plugin 主题仓库，以及 repositories.json 中配置的补充仓库；发现后直接进入自动校验，不需要人工逐个批准。repositories.json 可选 blocked_repositories 数组，用于明确排除仓库（同时下架其缓存条目）。
 
