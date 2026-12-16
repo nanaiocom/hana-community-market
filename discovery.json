@@ -197,6 +197,7 @@
     "hevelinduarte002/Hanako",
     "HMWRaniki/TARO-HANAKO",
     "honako08/HANAKO",
+    "hshenhao97-debug/agent-usage-hub",
     "hsz1273327/hanako-bambu-printer-console",
     "hsz1273327/hanako-code-shiftboss",
     "hsz1273327/hanako-image-trim",
@@ -355,6 +356,7 @@
     "openhanako-labs/openhanako-time-tracker",
     "OrlandoZh/HanacoPlugin",
     "OTalDoObama/HanakoBot",
+    "parallelarc/Awesome-AI-Waifu",
     "Peipeich/Hanakotoba",
     "penniey/Hanakotoba",
     "Peppermeow29/Hanako-BMB-Agent",
@@ -369,6 +371,7 @@
     "pomansoftware/Hanako",
     "pomansoftware/HanakoSource",
     "Prcentos/article",
+    "psyBeth/Hanako-Stocks",
     "purp1e-bk/resume-builder",
     "qfilianp/hanako",
     "QianLongGit/magpie",
@@ -2729,6 +2732,24 @@
       "status": "blocked"
     },
     {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "hshenhao97-debug/agent-usage-hub",
+      "repository_url": "https://github.com/hshenhao97-debug/agent-usage-hub",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "also_in_global": [],
+      "errors": [],
+      "repository": "hshenhao97-debug/hanako-usage-dashboard",
+      "source": "discovered",
+      "status": "published",
+      "validated_entries": 1
+    },
+    {
       "error": "No stable Release; source inspection only",
       "repository": "hsz1273327/hanako-bambu-printer-console",
       "repository_url": "https://github.com/hsz1273327/hanako-bambu-printer-console",
@@ -4555,6 +4576,16 @@
     },
     {
       "error": "No stable Release; source inspection only",
+      "repository": "parallelarc/Awesome-AI-Waifu",
+      "repository_url": "https://github.com/parallelarc/Awesome-AI-Waifu",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
       "repository": "Peipeich/Hanakotoba",
       "repository_url": "https://github.com/Peipeich/Hanakotoba",
       "source": "discovered",
@@ -4688,6 +4719,18 @@
       "source": "discovered",
       "source_indicators": [
         "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "psyBeth/Hanako-Stocks",
+      "repository_url": "https://github.com/psyBeth/Hanako-Stocks",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
       ],
       "status": "blocked"
     },
