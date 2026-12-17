@@ -233,6 +233,7 @@
     "jieni-gaoshou/jiexiaoni",
     "jingqiu2180/openshadow",
     "joaquimnet/hanako",
+    "joaquimnet/hanako-server",
     "JohnnyClaudeCh/openhanako-nas-connect",
     "JohnnyClaudeCh/openhanako-nas-deploy",
     "josephtjoa4878/Hanakohanazawa",
@@ -3145,6 +3146,18 @@
       "error": "No stable Release; source inspection only",
       "repository": "joaquimnet/hanako",
       "repository_url": "https://github.com/joaquimnet/hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "joaquimnet/hanako-server",
+      "repository_url": "https://github.com/joaquimnet/hanako-server",
       "source": "discovered",
       "source_indicators": [
         "README.md",
