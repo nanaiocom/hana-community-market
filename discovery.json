@@ -4,6 +4,7 @@
     "1137663156-commits/hanako-openbiliclaw",
     "147258369zhh-lgtm/lilimozi00",
     "15072176/Hanako",
+    "1725637330/hanako",
     "17308265071-pixel/hana-max-thinking",
     "17308265071-pixel/hana-minimal-mode",
     "20090106-520/DeepSeek-GUI",
@@ -46,6 +47,7 @@
     "BackEnd-marketopia/Hanakol",
     "bananas212321/HanakoOS",
     "Beautiful0407/hanako-local-bridge",
+    "BernabePosadas/OkuhanaHanako",
     "bhfgeeichsolo3047-byte/hana-code-tasks",
     "bhua7896/python-runner",
     "BingL-Li/vision-translation",
@@ -67,6 +69,7 @@
     "chinlinglain-collab/hanako-api-stability-plugin",
     "CiferaTeam/awesome-agents-team",
     "cjh-blip/cjh-agent-skills",
+    "CleoCheng/magpie",
     "CN-PlayerYe/huanshi",
     "cnlemon66/DocuStack",
     "cong-yuan/dsh-wasm-studio",
@@ -102,6 +105,7 @@
     "Fisch03/Hanako-Discord",
     "foreverhanakoo/hanako",
     "fukata-bit/hanakoice",
+    "fus0397/magpie",
     "fusangKBZ/xiaoe-downloader",
     "GanJuQY/approval-gate",
     "GaoZhi-ui/shen-he-writing",
@@ -181,6 +185,7 @@
     "hanakotobablog/hanakotobablog",
     "hanakoweb/hanako.tomita",
     "HanakoYS/HanakoYS",
+    "HappyDongD/geeker",
     "HarrySunV9x/hanakoi-jenkins",
     "HarrySunV9x/hanakoiStewardHarmony",
     "hayou2002/codex-reading-app",
@@ -473,6 +478,7 @@
     "XcellM/HanakoAllison",
     "Xin-zimu/dsh-workbuddy-connect-fixed",
     "xinjiprincess/1token-magpie",
+    "xmhuangzhijun-hue/ppx-agent",
     "xue-ding-e/Magpie-Next",
     "xugaoyang01/hanako",
     "xunshenwu-eng/knowledge-handbook",
@@ -672,6 +678,14 @@
       "source_indicators": [
         "README.md"
       ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "1725637330/hanako",
+      "repository_url": "https://github.com/1725637330/hanako",
+      "source": "discovered",
+      "source_indicators": [],
       "status": "blocked"
     },
     {
@@ -1137,6 +1151,18 @@
     },
     {
       "error": "No stable Release; source inspection only",
+      "repository": "BernabePosadas/OkuhanaHanako",
+      "repository_url": "https://github.com/BernabePosadas/OkuhanaHanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
       "repository": "bhfgeeichsolo3047-byte/hana-code-tasks",
       "repository_url": "https://github.com/bhfgeeichsolo3047-byte/hana-code-tasks",
       "source": "discovered",
@@ -1270,16 +1296,10 @@
       "status": "blocked"
     },
     {
-      "error": "No installable Release ZIP; source inspection only",
+      "error": "No stable Release; source inspection only",
       "repository": "chen6896qqwee/PPXANS-Harness",
       "repository_url": "https://github.com/chen6896qqwee/PPXANS-Harness",
       "source": "discovered",
-      "source_indicators": [
-        "README.md",
-        "package.json",
-        "plugins",
-        "src"
-      ],
       "status": "blocked"
     },
     {
@@ -1355,6 +1375,17 @@
       "source": "discovered",
       "source_indicators": [
         "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "CleoCheng/magpie",
+      "repository_url": "https://github.com/CleoCheng/magpie",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
       ],
       "status": "blocked"
     },
@@ -1737,6 +1768,17 @@
       "repository_url": "https://github.com/fukata-bit/hanakoice",
       "source": "discovered",
       "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "fus0397/magpie",
+      "repository_url": "https://github.com/fus0397/magpie",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
       "status": "blocked"
     },
     {
@@ -2512,6 +2554,12 @@
       "error": "No stable Release; source inspection only",
       "repository": "HanakoYS/HanakoYS",
       "repository_url": "https://github.com/HanakoYS/HanakoYS",
+      "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "repository": "HappyDongD/geeker",
       "source": "discovered",
       "status": "blocked"
     },
@@ -5820,6 +5868,18 @@
       "source_indicators": [
         "README.md",
         "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "xmhuangzhijun-hue/ppx-agent",
+      "repository_url": "https://github.com/xmhuangzhijun-hue/ppx-agent",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
       ],
       "status": "blocked"
     },
