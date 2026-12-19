@@ -128,6 +128,8 @@
     "haicaodang123/Hanako",
     "hainiya/sci-log",
     "han-kun-007/hanako",
+    "hana-go/hana-go-app",
+    "hana-go/hana-go-core",
     "hana-k0/HanakoHayakawa",
     "hanako-101/hanako-101",
     "Hanako-777/Antigravity-Token-Plugin",
@@ -404,6 +406,7 @@
     "senlib/looply",
     "senlib/qqmusic-unlocker",
     "shenmingganlin/hana-desktop-orchestrator",
+    "shenmingganlin/notification-hub-fusion",
     "shenmingganlin/notification-hub-vnext",
     "shiro123444/deepwork2api",
     "shota-mk/hanakotoba-garden",
@@ -2064,6 +2067,27 @@
       "repository_url": "https://github.com/han-kun-007/hanako",
       "source": "discovered",
       "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hana-go/hana-go-app",
+      "repository_url": "https://github.com/hana-go/hana-go-app",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "app"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hana-go/hana-go-core",
+      "repository_url": "https://github.com/hana-go/hana-go-core",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
       "status": "blocked"
     },
     {
@@ -5103,6 +5127,16 @@
     },
     {
       "error": "No stable Release; source inspection only",
+      "repository": "shenmingganlin/notification-hub-fusion",
+      "repository_url": "https://github.com/shenmingganlin/notification-hub-fusion",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
       "repository": "shenmingganlin/notification-hub-vnext",
       "repository_url": "https://github.com/shenmingganlin/notification-hub-vnext",
       "source": "discovered",
@@ -5887,9 +5921,9 @@
       "error": "Legacy manifest v1; v2 market compatibility not established",
       "manifest_id": null,
       "manifest_name": null,
-      "manifest_release_version": "0.1.5279-next.99",
+      "manifest_release_version": "0.1.5279-next.100",
       "manifest_version": 1,
-      "release_url": "https://github.com/xue-ding-e/Magpie-Next/releases/download/next-358c25a6cf7d/Magpie-Next-358c25a6cf7d-Windows-x64.zip",
+      "release_url": "https://github.com/xue-ding-e/Magpie-Next/releases/download/next-f65c81d8e390/Magpie-Next-f65c81d8e390-Windows-x64.zip",
       "repository": "xue-ding-e/Magpie-Next",
       "source": "discovered",
       "status": "blocked"
