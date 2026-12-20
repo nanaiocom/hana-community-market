@@ -46,6 +46,7 @@
     "b1ank1108/awesome-stars",
     "BackEnd-marketopia/Hanakol",
     "bananas212321/HanakoOS",
+    "baneeishaque/agent-skills",
     "Beautiful0407/hanako-local-bridge",
     "BernabePosadas/OkuhanaHanako",
     "bhfgeeichsolo3047-byte/hana-code-tasks",
@@ -130,6 +131,7 @@
     "han-kun-007/hanako",
     "hana-go/hana-go-app",
     "hana-go/hana-go-core",
+    "hana-go/hana-go-engine",
     "hana-k0/HanakoHayakawa",
     "hanako-101/hanako-101",
     "Hanako-777/Antigravity-Token-Plugin",
@@ -150,6 +152,7 @@
     "hanako2106/hanako2106",
     "Hanako29322/Hanako29322",
     "Hanako3/Hanako3",
+    "Hanako333/hanako",
     "Hanako56/Hanako56",
     "Hanako616/Hanako616",
     "Hanako69/Hanako69",
@@ -395,6 +398,7 @@
     "RmagSky/magpie",
     "RobertoHortaFilho/Jibaku-Shounen-Hanako-kun-Hanako",
     "roiding/Pica",
+    "RprPayador/magpie-plus",
     "Sabry50/Hanakol2ah",
     "SakuraSoul-Leaf/TernaryBonsai-KVMem-ROCm",
     "samsatop654-wq/Hanakomq",
@@ -425,7 +429,6 @@
     "tareusgf-jpg/hana-canvas-adapter",
     "tareusgf-jpg/hanako-dsh-adapter",
     "Tat-Akat-153/factorio-ai-builder",
-    "TaugXn/CommandLens",
     "TheEarlyWinter/chemeng-literature-search",
     "TheEarlyWinter/hana-computer-use-linux-guide",
     "TheEarlyWinter/hana-mobile-client",
@@ -1144,6 +1147,16 @@
       "repository_url": "https://github.com/bananas212321/HanakoOS",
       "source": "discovered",
       "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "baneeishaque/agent-skills",
+      "repository_url": "https://github.com/baneeishaque/agent-skills",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
       "status": "blocked"
     },
     {
@@ -2092,6 +2105,16 @@
     },
     {
       "error": "No stable Release; source inspection only",
+      "repository": "hana-go/hana-go-engine",
+      "repository_url": "https://github.com/hana-go/hana-go-engine",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
       "repository": "hana-k0/HanakoHayakawa",
       "repository_url": "https://github.com/hana-k0/HanakoHayakawa",
       "source": "discovered",
@@ -2260,6 +2283,16 @@
       "repository": "Hanako3/Hanako3",
       "repository_url": "https://github.com/Hanako3/Hanako3",
       "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "Hanako333/hanako",
+      "repository_url": "https://github.com/Hanako333/hanako",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
       "status": "blocked"
     },
     {
@@ -2869,9 +2902,6 @@
       "repository": "huanyu16/agent-skills",
       "repository_url": "https://github.com/huanyu16/agent-skills",
       "source": "discovered",
-      "source_indicators": [
-        "README.md"
-      ],
       "status": "blocked"
     },
     {
@@ -2879,10 +2909,6 @@
       "repository": "huanyu16/bypass",
       "repository_url": "https://github.com/huanyu16/bypass",
       "source": "discovered",
-      "source_indicators": [
-        "README.md",
-        "SKILL.md"
-      ],
       "status": "blocked"
     },
     {
@@ -4009,6 +4035,16 @@
     },
     {
       "also_in_global": [
+        "app/jiegehua-zhiyi"
+      ],
+      "errors": [],
+      "repository": "moononnn/Hanakao-jieyuhua-zhiyi",
+      "source": "discovered",
+      "status": "official_only",
+      "validated_entries": 0
+    },
+    {
+      "also_in_global": [
         "skill/hana-draft-image-zoom"
       ],
       "errors": [],
@@ -4985,6 +5021,17 @@
     },
     {
       "error": "No stable Release; source inspection only",
+      "repository": "RprPayador/magpie-plus",
+      "repository_url": "https://github.com/RprPayador/magpie-plus",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
       "repository": "Sabry50/Hanakol2ah",
       "repository_url": "https://github.com/Sabry50/Hanakol2ah",
       "source": "discovered",
@@ -5331,10 +5378,14 @@
       "status": "blocked"
     },
     {
-      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "also_in_global": [
+        "app/command-lens"
+      ],
+      "errors": [],
       "repository": "TaugXn/CommandLens",
       "source": "discovered",
-      "status": "blocked"
+      "status": "official_only",
+      "validated_entries": 0
     },
     {
       "error": "No installable Release ZIP; source inspection only",
