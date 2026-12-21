@@ -4001,6 +4001,14 @@
       "status": "blocked"
     },
     {
+      "also_in_global": [],
+      "errors": [],
+      "repository": "Mo1ssanite/hanako-video-digest",
+      "source": "discovered",
+      "status": "published",
+      "validated_entries": 1
+    },
+    {
       "error": "No installable Release ZIP; source inspection only",
       "repository": "Mo1ssanite/video-digest",
       "repository_url": "https://github.com/Mo1ssanite/video-digest",
@@ -5020,14 +5028,9 @@
       "status": "blocked"
     },
     {
-      "error": "No stable Release; source inspection only",
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
       "repository": "RprPayador/magpie-plus",
-      "repository_url": "https://github.com/RprPayador/magpie-plus",
       "source": "discovered",
-      "source_indicators": [
-        "README.md",
-        "plugins"
-      ],
       "status": "blocked"
     },
     {
