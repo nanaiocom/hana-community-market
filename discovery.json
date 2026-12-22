@@ -39,6 +39,7 @@
     "Arrokoth446/openhanako-ba-agents",
     "aryan-megagroup/HANAKORI2",
     "Asukaleo-aa/qiushi-systems-engineering",
+    "Autinight/hana-math",
     "Autinight/token-tracker",
     "avab22263-hash/Hanako",
     "aymericdamien/TopDeepLearning",
@@ -645,6 +646,14 @@
       "status": "blocked"
     },
     {
+      "also_in_global": [],
+      "errors": [],
+      "repository": "139zbc/hana-advisor-mode",
+      "source": "discovered",
+      "status": "published",
+      "validated_entries": 1
+    },
+    {
       "also_in_global": [
         "app/hana-excalidraw"
       ],
@@ -1074,11 +1083,16 @@
     },
     {
       "also_in_global": [],
-      "errors": [],
+      "errors": [
+        {
+          "asset": "app-hana-math-2.0.17.entry.json",
+          "error": "Permission declaration changed; review required"
+        }
+      ],
       "repository": "Autinight/hana-math",
       "source": "discovered",
-      "status": "published",
-      "validated_entries": 1
+      "status": "blocked",
+      "validated_entries": 0
     },
     {
       "error": "No stable Release; source inspection only",
@@ -1395,14 +1409,9 @@
       "status": "blocked"
     },
     {
-      "error": "No stable Release; source inspection only",
+      "error": "No root manifest.json; not a confirmed installable App ZIP",
       "repository": "CleoCheng/magpie",
-      "repository_url": "https://github.com/CleoCheng/magpie",
       "source": "discovered",
-      "source_indicators": [
-        "README.md",
-        "plugins"
-      ],
       "status": "blocked"
     },
     {
@@ -5028,9 +5037,14 @@
       "status": "blocked"
     },
     {
-      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "error": "No stable Release; source inspection only",
       "repository": "RprPayador/magpie-plus",
+      "repository_url": "https://github.com/RprPayador/magpie-plus",
       "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
       "status": "blocked"
     },
     {
