@@ -2,6 +2,7 @@
   "blocked_repositories": [],
   "discovered_unapproved": [
     "1137663156-commits/hanako-openbiliclaw",
+    "139zbc/hana-advisor-mode",
     "147258369zhh-lgtm/lilimozi00",
     "15072176/Hanako",
     "1725637330/hanako",
@@ -55,6 +56,7 @@
     "BingL-Li/vision-translation",
     "BitolaHacklab/Hanako",
     "BlokyMose/Hanako",
+    "BlueOriginAI/reRoute",
     "boyapril1025/hanako-mobile-lite",
     "BrainMozi/hana-reader",
     "bruceyu0623/lu-xun-perspective-skill",
@@ -647,11 +649,16 @@
     },
     {
       "also_in_global": [],
-      "errors": [],
+      "errors": [
+        {
+          "asset": "app-hana-advisor-mode-0.13.0.entry.json",
+          "error": "Permission declaration changed; review required"
+        }
+      ],
       "repository": "139zbc/hana-advisor-mode",
       "source": "discovered",
-      "status": "published",
-      "validated_entries": 1
+      "status": "blocked",
+      "validated_entries": 0
     },
     {
       "also_in_global": [
@@ -1239,6 +1246,17 @@
       "source": "discovered",
       "source_indicators": [
         "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "BlueOriginAI/reRoute",
+      "repository_url": "https://github.com/BlueOriginAI/reRoute",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
       ],
       "status": "blocked"
     },
@@ -3468,7 +3486,11 @@
       "repository": "kimmichh/hanakol",
       "repository_url": "https://github.com/kimmichh/hanakol",
       "source": "discovered",
-      "source_indicators": [],
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
       "status": "blocked"
     },
     {
