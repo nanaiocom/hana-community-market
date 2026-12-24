@@ -257,6 +257,7 @@
     "kabutinhodubs/Hanako",
     "Kalamari2002/Hanako",
     "kaprids/Elara",
+    "KaranocaVe/magpie-private",
     "KarynaSakura/Hanako",
     "KavingaMediaUnit/hanakorean-",
     "kennylo-can/firefly-wrap-tool",
@@ -651,7 +652,7 @@
       "also_in_global": [],
       "errors": [
         {
-          "asset": "app-hana-advisor-mode-0.13.0.entry.json",
+          "asset": "app-hana-advisor-mode-0.14.8.entry.json",
           "error": "Permission declaration changed; review required"
         }
       ],
@@ -3404,6 +3405,17 @@
       "source": "discovered",
       "source_indicators": [
         "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "KaranocaVe/magpie-private",
+      "repository_url": "https://github.com/KaranocaVe/magpie-private",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
       ],
       "status": "blocked"
     },
