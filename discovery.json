@@ -302,6 +302,7 @@
     "LOVEYUE40/DeepseekHarness-Desktop",
     "ltfourrier/hanako",
     "LuluaneS/native-windows-codex-claude-keepalive",
+    "LuoXuana/hanako-playground",
     "luqmansen/Hanako",
     "LynnMerkyor/Lynn",
     "MadiGaming/hanakotranscripts",
@@ -471,6 +472,7 @@
     "WangRongsheng/awesome-LLM-resources",
     "warm3snow/magpie",
     "web-logs2/HanakoSakura",
+    "wedfkewn/magpie-relays",
     "Wellux/awesome-agent-os",
     "WhisprWhispr/hanako",
     "wibushin858/hanako",
@@ -652,7 +654,7 @@
       "also_in_global": [],
       "errors": [
         {
-          "asset": "app-hana-advisor-mode-0.14.8.entry.json",
+          "asset": "app-hana-advisor-mode-0.15.0.entry.json",
           "error": "Permission declaration changed; review required"
         }
       ],
@@ -3883,6 +3885,14 @@
     },
     {
       "error": "No stable Release; source inspection only",
+      "repository": "LuoXuana/hanako-playground",
+      "repository_url": "https://github.com/LuoXuana/hanako-playground",
+      "source": "discovered",
+      "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
       "repository": "luqmansen/Hanako",
       "repository_url": "https://github.com/luqmansen/Hanako",
       "source": "discovered",
@@ -4254,7 +4264,7 @@
       "status": "blocked"
     },
     {
-      "error": "No root manifest.json; not a confirmed installable App ZIP",
+      "error": "Unsafe ZIP path, symlink or encrypted member: 'Token Proxy.app/Contents/MacOS/magpie'",
       "repository": "mxyhi/token_proxy",
       "source": "discovered",
       "status": "blocked"
@@ -5827,6 +5837,17 @@
       "repository_url": "https://github.com/web-logs2/HanakoSakura",
       "source": "discovered",
       "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "wedfkewn/magpie-relays",
+      "repository_url": "https://github.com/wedfkewn/magpie-relays",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
       "status": "blocked"
     },
     {
