@@ -47,6 +47,7 @@
     "azzab/opencodex-desktop",
     "b1ank1108/awesome-stars",
     "BackEnd-marketopia/Hanakol",
+    "baipinaaa/magpie",
     "bananas212321/HanakoOS",
     "baneeishaque/agent-skills",
     "Beautiful0407/hanako-local-bridge",
@@ -129,6 +130,7 @@
     "Guojiz/claude-desktop-tweak-models",
     "Guojiz/llm-provider-compat",
     "gusong1729/deep-reading",
+    "Hai-ziyi/hana-plugin-team-workflow",
     "haicaodang123/Hanako",
     "hainiya/sci-log",
     "han-kun-007/hanako",
@@ -265,6 +267,7 @@
     "KentwareDemo/openhanako",
     "KhalilYamber/hana-dsh-bridge",
     "Khooidznhat/Hanakobot",
+    "kid2020-lab/packages",
     "Killin-7/novel-vault",
     "kimmichh/hanakol",
     "Kiranwin/hana-proactive",
@@ -309,6 +312,7 @@
     "Magnemomet/Hana-Poworkbench",
     "maheshre/hanakonda",
     "Marketopiateam/Hanakol",
+    "martin98-afk/DriFox",
     "masatoru/Hanako",
     "Mayonier/HanakolEh2",
     "MDx-MoJe/hana-usage-dashboard",
@@ -1095,7 +1099,7 @@
       "also_in_global": [],
       "errors": [
         {
-          "asset": "app-hana-math-2.0.17.entry.json",
+          "asset": "app-hana-math-2.0.27.entry.json",
           "error": "Permission declaration changed; review required"
         }
       ],
@@ -1163,6 +1167,17 @@
       "repository": "BackEnd-marketopia/Hanakol",
       "repository_url": "https://github.com/BackEnd-marketopia/Hanakol",
       "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "baipinaaa/magpie",
+      "repository_url": "https://github.com/baipinaaa/magpie",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
       "status": "blocked"
     },
     {
@@ -2083,6 +2098,17 @@
       "source": "discovered",
       "status": "official_only",
       "validated_entries": 0
+    },
+    {
+      "error": "Legacy manifest v1; v2 market compatibility not established",
+      "manifest_id": "team-workflow",
+      "manifest_name": "Team Workflow",
+      "manifest_release_version": "0.2.0",
+      "manifest_version": 1,
+      "release_url": "https://github.com/Hai-ziyi/hana-plugin-team-workflow/releases/download/v0.2.0/hana-plugin-team-workflow-0.2.0.zip",
+      "repository": "Hai-ziyi/hana-plugin-team-workflow",
+      "source": "discovered",
+      "status": "blocked"
     },
     {
       "error": "No stable Release; source inspection only",
@@ -3490,6 +3516,16 @@
       "status": "blocked"
     },
     {
+      "error": "No stable Release; source inspection only",
+      "repository": "kid2020-lab/packages",
+      "repository_url": "https://github.com/kid2020-lab/packages",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
       "error": "Unsafe ZIP path, symlink or encrypted member: 'novel-vault\\\\index.js'",
       "repository": "Killin-7/novel-vault",
       "source": "discovered",
@@ -3941,6 +3977,17 @@
       "repository": "Marketopiateam/Hanakol",
       "repository_url": "https://github.com/Marketopiateam/Hanakol",
       "source": "discovered",
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "martin98-afk/DriFox",
+      "repository_url": "https://github.com/martin98-afk/DriFox",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
       "status": "blocked"
     },
     {
@@ -6041,14 +6088,14 @@
       "status": "blocked"
     },
     {
-      "error": "Legacy manifest v1; v2 market compatibility not established",
-      "manifest_id": null,
-      "manifest_name": null,
-      "manifest_release_version": "0.1.5279-next.100",
-      "manifest_version": 1,
-      "release_url": "https://github.com/xue-ding-e/Magpie-Next/releases/download/next-f65c81d8e390/Magpie-Next-f65c81d8e390-Windows-x64.zip",
+      "error": "No installable Release ZIP; source inspection only",
       "repository": "xue-ding-e/Magpie-Next",
+      "repository_url": "https://github.com/xue-ding-e/Magpie-Next",
       "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
+      ],
       "status": "blocked"
     },
     {
