@@ -132,6 +132,7 @@
     "gusong1729/deep-reading",
     "Hai-ziyi/hana-plugin-team-workflow",
     "haicaodang123/Hanako",
+    "hainiya/hana-oauth",
     "hainiya/sci-log",
     "han-kun-007/hanako",
     "hana-go/hana-go-app",
@@ -352,6 +353,7 @@
     "Nico0713520/dsh-research",
     "Nico0713520/universal-computer-use",
     "NikAlex09/HanakoList",
+    "Niomesan/hanakoisbestgirl-archive",
     "nl-hanako/hanako",
     "nonniya/hanakotoba",
     "Nshikawakazuki/HANAKO",
@@ -390,6 +392,7 @@
     "plfccc/nikou-magpie",
     "pomansoftware/Hanako",
     "pomansoftware/HanakoSource",
+    "PPBOND/magpie-gateway",
     "Prcentos/article",
     "psyBeth/Hanako-Stocks",
     "purp1e-bk/resume-builder",
@@ -2116,6 +2119,16 @@
       "repository_url": "https://github.com/haicaodang123/Hanako",
       "source": "discovered",
       "source_indicators": [],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
+      "repository": "hainiya/hana-oauth",
+      "repository_url": "https://github.com/hainiya/hana-oauth",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md"
+      ],
       "status": "blocked"
     },
     {
@@ -4458,6 +4471,18 @@
     },
     {
       "error": "No stable Release; source inspection only",
+      "repository": "Niomesan/hanakoisbestgirl-archive",
+      "repository_url": "https://github.com/Niomesan/hanakoisbestgirl-archive",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No stable Release; source inspection only",
       "repository": "nl-hanako/hanako",
       "repository_url": "https://github.com/nl-hanako/hanako",
       "source": "discovered",
@@ -4938,6 +4963,17 @@
       "source": "discovered",
       "source_indicators": [
         "README.md"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "PPBOND/magpie-gateway",
+      "repository_url": "https://github.com/PPBOND/magpie-gateway",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "plugins"
       ],
       "status": "blocked"
     },
