@@ -521,6 +521,7 @@
     "zazzzzzzz/Dream-Work-Theme",
     "zeenhamdan123/Hanakoo",
     "zengyi-thinking/Lumora",
+    "zeropointa/HanakoX",
     "zhang8019/hank-knowledge",
     "zhigong0506/hana-window-capture",
     "Zhiyuan-Fan/Awesome-DeepSeek-Harness-Plugins",
@@ -619,7 +620,7 @@
       "also_in_global": [],
       "errors": [
         {
-          "asset": "app-voice-input-0.0.3.entry.json",
+          "asset": "app-voice-input-0.1.6.entry.json",
           "error": "Permission declaration changed; review required"
         }
       ],
@@ -6377,6 +6378,17 @@
       "source_indicators": [
         "README.md",
         "package.json"
+      ],
+      "status": "blocked"
+    },
+    {
+      "error": "No installable Release ZIP; source inspection only",
+      "repository": "zeropointa/HanakoX",
+      "repository_url": "https://github.com/zeropointa/HanakoX",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "app"
       ],
       "status": "blocked"
     },
