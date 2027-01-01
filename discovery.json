@@ -31,6 +31,7 @@
     "adoublegirl-dev/memo",
     "AdrianAndroid/DeepSeek-GUI",
     "ahahou3/product_mng",
+    "ai-deliv-usagi/hanakoyomi",
     "AidenXu-1/SkillBox",
     "Alex0921001/hanako-agent-monitor",
     "andrew05060414/magpie",
@@ -997,6 +998,18 @@
       "status": "blocked"
     },
     {
+      "error": "No stable Release; source inspection only",
+      "repository": "ai-deliv-usagi/hanakoyomi",
+      "repository_url": "https://github.com/ai-deliv-usagi/hanakoyomi",
+      "source": "discovered",
+      "source_indicators": [
+        "README.md",
+        "package.json",
+        "src"
+      ],
+      "status": "blocked"
+    },
+    {
       "error": "No root manifest.json; not a confirmed installable App ZIP",
       "repository": "AidenXu-1/SkillBox",
       "source": "discovered",
@@ -1103,7 +1116,7 @@
       "also_in_global": [],
       "errors": [
         {
-          "asset": "app-hana-math-2.0.27.entry.json",
+          "asset": "app-hana-math-2.0.44.entry.json",
           "error": "Permission declaration changed; review required"
         }
       ],
@@ -5491,7 +5504,23 @@
     {
       "also_in_global": [],
       "errors": [],
+      "repository": "TAOGODZEN/Hanako-agent--feed-archive",
+      "source": "discovered",
+      "status": "published",
+      "validated_entries": 1
+    },
+    {
+      "also_in_global": [],
+      "errors": [],
       "repository": "TAOGODZEN/Hanako-agent--lan-access",
+      "source": "discovered",
+      "status": "published",
+      "validated_entries": 1
+    },
+    {
+      "also_in_global": [],
+      "errors": [],
+      "repository": "TAOGODZEN/Hanako-agent--suishiji",
       "source": "discovered",
       "status": "published",
       "validated_entries": 1
@@ -5824,6 +5853,14 @@
       "source": "discovered",
       "source_indicators": [],
       "status": "blocked"
+    },
+    {
+      "also_in_global": [],
+      "errors": [],
+      "repository": "user-Jjjj/session-group-chat",
+      "source": "discovered",
+      "status": "published",
+      "validated_entries": 1
     },
     {
       "error": "Legacy manifest v1; v2 market compatibility not established",

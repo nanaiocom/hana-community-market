@@ -406,9 +406,41 @@
     {
       "archive": {
         "format": "zip",
-        "sha256": "393b119883ad8d922abc3024cfc7a329e9d532849761e39809ea8b4d5d36079b",
-        "size": 1737803,
-        "url": "https://github.com/TAOGODZEN/Hanako-agent--lan-access/releases/download/v2.4.1/hana-lan-access-v2.4.1.zip"
+        "sha256": "83dd75e739eb723f8a9584df65a13860d8efab4bea11545db1bf2fe466857f2a",
+        "size": 1337349,
+        "url": "https://github.com/TAOGODZEN/Hanako-agent--feed-archive/releases/download/v1.0.11/hana-feed-archive-v1.0.11.zip"
+      },
+      "compatibility": {
+        "minAppVersion": "1.2.0"
+      },
+      "description": "自动永久保存 Hanako 每日生成的全部日报与日记，一键打捞本机历史过期日报，支持按时间线浏览、全文检索、收藏批注、极简报刊与原版卡片双视图阅读及 Markdown / HTML 导出（适配 Windows 与 macOS）。",
+      "id": "hana-feed-archive",
+      "kind": "app",
+      "name": "日报馆",
+      "permissions": [
+        {
+          "capability": "app/runtime.execute"
+        },
+        {
+          "capability": "app/runtime.local-machine"
+        },
+        {
+          "capability": "app/runtime.network"
+        },
+        {
+          "capability": "app/ui.clipboard-write"
+        }
+      ],
+      "publisher": "TAOGODZEN",
+      "repository": "https://github.com/TAOGODZEN/Hanako-agent--feed-archive",
+      "version": "1.0.11"
+    },
+    {
+      "archive": {
+        "format": "zip",
+        "sha256": "9f96888f963bd553ec4737b902ba66fafcd9f3b2e64b7a2dc981be434dcc1083",
+        "size": 1738486,
+        "url": "https://github.com/TAOGODZEN/Hanako-agent--lan-access/releases/download/v2.4.5/hana-lan-access-v2.4.5.zip"
       },
       "compatibility": {
         "minAppVersion": "1.2.0"
@@ -433,7 +465,7 @@
       ],
       "publisher": "TAOGODZEN",
       "repository": "https://github.com/TAOGODZEN/Hanako-agent--lan-access",
-      "version": "2.4.1"
+      "version": "2.4.5"
     },
     {
       "archive": {
@@ -526,6 +558,44 @@
       "publisher": "gkd2323c",
       "repository": "https://github.com/gkd2323c/hana-rule-system",
       "version": "0.2.0"
+    },
+    {
+      "archive": {
+        "format": "zip",
+        "sha256": "44a2a66fa200e06a8e3f9ddd86a39004ba921df7aafcaefaf466c202411ee9c5",
+        "size": 1822288,
+        "url": "https://github.com/TAOGODZEN/Hanako-agent--suishiji/releases/download/v1.0.4/hana-suishiji-v1.0.4.zip"
+      },
+      "compatibility": {
+        "minAppVersion": "1.2.0"
+      },
+      "description": "零依赖本地优先的个人影像归档与日常手记全页应用：纯 Markdown 与原图开放存储、农历二十四节气、岁时年轮、隐匿隐私边界、一键备份导入导出、档案体检、自定义数据目录，以及供花只读检索与看图的时光工具箱（兼容 Windows 与 macOS）。",
+      "id": "hana-suishiji",
+      "kind": "app",
+      "name": "岁时记",
+      "permissions": [
+        {
+          "capability": "app/runtime.execute"
+        },
+        {
+          "capability": "app/runtime.local-machine"
+        },
+        {
+          "capability": "app/runtime.network"
+        },
+        {
+          "capability": "app/ui.clipboard-write"
+        },
+        {
+          "capability": "app/tools.expose-to-model"
+        },
+        {
+          "capability": "app/session.start-turn"
+        }
+      ],
+      "publisher": "TAOGODZEN",
+      "repository": "https://github.com/TAOGODZEN/Hanako-agent--suishiji",
+      "version": "1.0.4"
     },
     {
       "archive": {
@@ -893,6 +963,45 @@
     {
       "archive": {
         "format": "zip",
+        "sha256": "67da6ba7ecbc2fb20e6a93ecba4bfc87c6eb2249fe02b8e2b1ffe20faf82cbab",
+        "size": 4498400,
+        "url": "https://github.com/user-Jjjj/session-group-chat/releases/download/v0.13.5/app-session-group-chat-0.13.5.zip"
+      },
+      "compatibility": {
+        "minAppVersion": "1.6.74-beta"
+      },
+      "description": "一個房，2–4 個 agent，同一條訊息流：你打字或講話（即時語音轉錄），訊息送進各個 agent 自己的 session，回覆回到同一個房。到「設定 → 多聲房」填每個成員的 session id。",
+      "icon": "data:image/png;base64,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",
+      "id": "session-group-chat",
+      "kind": "app",
+      "name": "多聲房",
+      "permissions": [
+        {
+          "capability": "app/sessions.manage"
+        },
+        {
+          "capability": "app/session.start-turn"
+        },
+        {
+          "capability": "app/sessions.read"
+        },
+        {
+          "capability": "app/ui.microphone"
+        },
+        {
+          "capability": "app/process.spawn"
+        },
+        {
+          "capability": "app/tools.expose-to-model"
+        }
+      ],
+      "publisher": "若玉",
+      "repository": "https://github.com/user-Jjjj/session-group-chat",
+      "version": "0.13.5"
+    },
+    {
+      "archive": {
+        "format": "zip",
         "sha256": "620de91e3e4d1b3f3b6802122797fe3f3389c41f0b34927b369bdfd6ed364a94",
         "size": 3016203,
         "url": "https://github.com/TheEarlyWinter/token-tracker/releases/download/v7.3.2/token-tracker-v7.3.2.zip"
@@ -1068,7 +1177,7 @@
     }
   ],
   "name": "Hana Community Market",
-  "publishedAt": "2026-12-31T09:34:52Z",
+  "publishedAt": "2027-01-01T09:54:53Z",
   "schemaVersion": 2,
   "sourceId": "sculpturetime-community"
 }
